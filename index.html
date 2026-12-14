@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coca and violence against civilians in Colombia, 1960–2024 (simulated data)</title>
+<meta name="description" content="Interactive dashboard of coca cultivation and killings of civilians in Colombia by municipality, 1960–2024. All figures are simulated.">
+<style>
+:root {
+  color-scheme: light dark;
+  --font-anthropic-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-anthropic-serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
+  --cds-font-size-title: 30px; --cds-font-size-heading: 18px; --cds-font-size-body: 15px; --cds-font-size-caption: 12.5px;
+  --cds-font-weight-medium: 600;
+  --cds-gap-xs: 6px; --cds-gap-sm: 10px; --cds-gap-md: 16px; --cds-gap-lg: 24px;
+  --cds-pad-sm: 8px; --cds-pad-md: 14px; --cds-pad-lg: 20px;
+  --cds-radius: 8px;
+  --color-bg: #f6f5f1; --color-panel: #ffffff; --color-fg: #1f1e1b; --color-fg-muted: #6b6862;
+  --color-border-line: #e3e0d8; --color-ok: #2e7d4f; --color-warn: #b7791f; --color-bad: #c0392b;
+  --cds-chart-grid: #ebe8e1; --cds-chart-axis: #a8a49b; --cds-chart-reference: #8d897f; --cds-chart-muted: #b9b5ac;
+  --cds-text-secondary: #6b6862; --cds-surface-popover: #ffffff; --cds-border: #e3e0d8;
+  --cds-shadow-popover: 0 6px 20px rgba(0,0,0,.12);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #161614; --color-panel: #1f1f1d; --color-fg: #ecebe6; --color-fg-muted: #a09d95;
+    --color-border-line: #34332f; --color-ok: #5cc08a; --color-warn: #e0a84a; --color-bad: #ef6b5b;
+    --cds-chart-grid: #2c2b28; --cds-chart-axis: #5d5b55; --cds-chart-reference: #7a776f; --cds-chart-muted: #5f5d57;
+    --cds-text-secondary: #a09d95; --cds-surface-popover: #2a2a27; --cds-border: #3d3c37;
+    --cds-shadow-popover: 0 6px 20px rgba(0,0,0,.45);
+  }
+}
+[hidden] { display: none !important; }
+html { background: var(--color-bg); }
+body { margin: 0; padding: 24px clamp(12px, 3vw, 40px) 48px; max-width: 1280px; margin-inline: auto; background: var(--color-bg); color: var(--color-fg); font-family: var(--font-anthropic-sans); -webkit-font-smoothing: antialiased; }
+.dash-select { font: inherit; font-size: var(--cds-font-size-caption); color: var(--color-fg); background: var(--color-bg); border: 1px solid var(--color-border-line); border-radius: 999px; padding: 6px 28px 6px 12px; max-width: 320px; }
+.cc a { color: inherit; }
+.cc-loading { position: fixed; right: 16px; bottom: 16px; z-index: 10; background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: 999px; padding: 6px 14px; font-size: 12.5px; color: var(--color-fg-muted); box-shadow: var(--cds-shadow-popover); }
+html.cc-ready .cc-loading { display: none; }
+.cc-footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--color-border-line); font-size: 12.5px; color: var(--color-fg-muted); line-height: 1.6; }
+</style>
+<script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+<script src="runtime.js"></script>
+</head>
+<body>
+<div class="cc-loading" role="status">Loading data…</div>
+<style>
+.cc { font-family: var(--font-anthropic-sans); color: var(--color-fg); }
+.cc h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: clamp(26px, 4vw, 38px); line-height: 1.12; letter-spacing: -0.01em; margin: 0 0 var(--cds-gap-sm); max-width: 24ch; }
+.cc h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0 0 var(--cds-gap-xs); }
+.cc h3 { font-size: var(--cds-font-size-body); font-weight: var(--cds-font-weight-medium); margin: var(--cds-gap-lg) 0 var(--cds-gap-xs); }
+.cc p { margin: 0 0 var(--cds-gap-sm); line-height: 1.5; }
+.cc-muted { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+.cc-eyebrow { text-transform: uppercase; letter-spacing: 0.12em; font-size: 11px; color: var(--color-fg-muted); margin-bottom: var(--cds-gap-xs); }
+
+/* hero */
+.cc-hero { position: relative; overflow: hidden; border: 1px solid var(--color-border-line); border-radius: calc(var(--cds-radius) * 2); padding: var(--cds-pad-lg) var(--cds-pad-lg) var(--cds-pad-md); margin-bottom: var(--cds-gap-md);
+  background: linear-gradient(135deg, color-mix(in srgb, var(--cc-c, transparent) 16%, var(--color-panel)) 0%, var(--color-panel) 55%, color-mix(in srgb, var(--cc-c2, transparent) 12%, var(--color-panel)) 100%); }
+.cc-hero-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: var(--cds-gap-lg); align-items: end; }
+@media (max-width: 760px) { .cc-hero-grid { grid-template-columns: 1fr; } }
+.cc-bigyear { font-family: var(--font-anthropic-serif); font-size: clamp(56px, 9vw, 96px); line-height: 0.9; font-variant-numeric: tabular-nums; letter-spacing: -0.03em; color: var(--color-fg); }
+.cc-take { font-size: var(--cds-font-size-body); max-width: 62ch; }
+.cc-take b { font-variant-numeric: tabular-nums; }
+.cc-banner { display: inline-flex; flex-wrap: wrap; gap: 4px 8px; align-items: baseline; border: 1px solid var(--color-warn); border-radius: 999px; padding: 3px 12px; margin: var(--cds-gap-xs) 0 var(--cds-gap-sm); font-size: var(--cds-font-size-caption); background: var(--color-panel); }
+.cc-era-now { border-left: 3px solid var(--cc-c, var(--color-fg)); padding: 2px 0 2px 12px; }
+.cc-era-now b { display: block; font-size: var(--cds-font-size-body); margin-bottom: 2px; }
+
+/* timeline */
+.cc-tl-wrap { margin-top: var(--cds-gap-md); }
+.cc-eras { display: flex; gap: 4px; flex-wrap: wrap; margin-bottom: 6px; }
+.cc-era { background: var(--color-bg); color: var(--color-fg-muted); border: 1px solid var(--color-border-line); border-radius: 999px; padding: 3px 10px; font: inherit; font-size: 12px; cursor: pointer; }
+.cc-era:hover { color: var(--color-fg); border-color: var(--color-fg-muted); }
+.cc-era[aria-pressed="true"] { background: var(--color-fg); color: var(--color-bg); border-color: var(--color-fg); }
+.cc-timeline { min-height: 194px; }
+.cc-tl-bar { opacity: 0.85; }
+.cc-tl-bar.cc-tl-prov { opacity: 0.35; }
+.cc-tl-coca { opacity: 0.55; }
+.cc-tl-cursor { stroke: var(--color-fg); stroke-width: 1.5; }
+.cc-tl-knob { fill: var(--color-fg); }
+.cc-era-band { fill: var(--color-fg); fill-opacity: 0.045; }
+.cc svg text.cc-era-label { fill: var(--color-fg-muted); font-size: 10px; letter-spacing: 0.04em; font-family: var(--font-anthropic-sans); }
+
+/* tabs and controls */
+.cc-tabs { display: flex; gap: var(--cds-gap-xs); border-bottom: 1px solid var(--color-border-line); margin: var(--cds-gap-md) 0; }
+.cc-tab { background: none; border: 0; border-bottom: 2px solid transparent; padding: var(--cds-pad-sm) var(--cds-pad-md); color: var(--color-fg-muted); font: inherit; cursor: pointer; }
+.cc-tab[aria-selected="true"] { color: var(--color-fg); border-bottom-color: var(--color-fg); }
+@media (min-width: 1100px) { .cc-controls { position: sticky; top: 0; z-index: 4; } }
+.cc-controls { display: flex; flex-wrap: wrap; gap: var(--cds-gap-md); align-items: end; margin: 0 0 var(--cds-gap-md); padding: var(--cds-pad-sm) var(--cds-pad-md); background: color-mix(in srgb, var(--color-panel) 92%, transparent); backdrop-filter: blur(6px); border: 1px solid var(--color-border-line); border-radius: calc(var(--cds-radius) * 2); }
+.cc-ctl { display: flex; flex-direction: column; gap: 4px; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.cc-seg { display: inline-flex; border: 1px solid var(--color-border-line); border-radius: 999px; overflow: hidden; }
+.cc-seg button { background: var(--color-bg); color: var(--color-fg); border: 0; padding: 6px 12px; font: inherit; font-size: var(--cds-font-size-caption); cursor: pointer; }
+.cc-seg button + button { border-left: 1px solid var(--color-border-line); }
+.cc-seg button[aria-pressed="true"] { background: var(--color-fg); color: var(--color-bg); }
+.cc-yearrow { display: flex; align-items: center; gap: var(--cds-gap-sm); }
+.cc-yearrow input { width: min(300px, 52vw); accent-color: var(--color-fg); }
+.cc-yearrow b { font-size: var(--cds-font-size-heading); font-variant-numeric: tabular-nums; color: var(--color-fg); min-width: 3em; }
+.cc-btn { background: var(--color-bg); color: var(--color-fg); border: 1px solid var(--color-border-line); border-radius: 999px; padding: 5px 12px; font: inherit; font-size: var(--cds-font-size-caption); cursor: pointer; }
+.cc-btn:hover { border-color: var(--color-fg-muted); }
+
+/* cards */
+.cc-kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: var(--cds-gap-md); margin-bottom: var(--cds-gap-md); }
+.cc-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: calc(var(--cds-radius) * 2); padding: var(--cds-pad-lg); min-width: 0; }
+.cc-kpi { position: relative; overflow: hidden; border-top: 3px solid var(--cc-c, var(--color-border-line)); }
+.cc-kpi .cc-big { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: clamp(26px, 3vw, 34px); font-variant-numeric: tabular-nums; display: block; margin: 4px 0 2px; }
+.cc-spark { height: 30px; margin-top: 6px; }
+.cc-spark-area { opacity: 0.16; }
+.cc-up { color: var(--color-bad); }
+.cc-down { color: var(--color-ok); }
+.cc-row { display: flex; flex-wrap: wrap; gap: var(--cds-gap-md); margin-bottom: var(--cds-gap-md); }
+.cc-row > .cc-map-card { flex: 3 1 440px; }
+.cc-row > .cc-detail { flex: 2 1 290px; }
+.cc-row > .cc-half { flex: 1 1 340px; }
+.cc-section-head { display: flex; align-items: baseline; gap: var(--cds-gap-sm); margin: var(--cds-gap-lg) 0 var(--cds-gap-sm); }
+.cc-section-head .cc-num-badge { font-family: var(--font-anthropic-serif); font-size: 22px; color: var(--color-fg-muted); }
+.cc-section-head h2 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: 24px; margin: 0; }
+.cc-chart { min-height: 140px; }
+.cc-mapbox { min-height: 420px; }
+.cc-scatter { min-height: 280px; }
+.cc-legend { display: flex; flex-wrap: wrap; gap: 4px 14px; align-items: center; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: var(--cds-gap-xs) 0 var(--cds-gap-sm); }
+.cc-legend span { display: inline-flex; align-items: center; gap: 5px; }
+.cc-sw { display: inline-block; width: 10px; height: 10px; border-radius: 2px; flex: none; background: var(--cc-c); }
+.cc-ramp { display: inline-flex; }
+.cc-ramp i { display: inline-block; width: 22px; height: 10px; }
+.cc-biv { display: grid; grid-template-columns: auto repeat(3, 18px); grid-template-rows: repeat(3, 18px) auto; gap: 2px; align-items: center; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.cc-biv i { width: 18px; height: 18px; display: block; border-radius: 2px; }
+.cc-biv .cc-ylab { grid-row: 1 / 4; writing-mode: vertical-rl; transform: rotate(180deg); padding-right: 4px; }
+.cc-biv .cc-xlab { grid-column: 2 / 5; }
+.cc-bivwrap { display: flex; gap: var(--cds-gap-lg); align-items: center; flex-wrap: wrap; margin: var(--cds-gap-xs) 0 var(--cds-gap-sm); }
+.cc-cell { fill: var(--color-fg); fill-opacity: 1; stroke: var(--color-panel); stroke-width: 0.4; }
+.cc-cell.cc-zero { fill-opacity: 0.05; }
+.cc-outline { fill: none; stroke: var(--cds-chart-axis); stroke-width: 1; }
+.cc-sel { fill: none; stroke: var(--color-fg); stroke-width: 2.5; }
+.cc-grid { stroke: var(--cds-chart-grid); stroke-width: 1; }
+.cc-ref { stroke: var(--cds-chart-reference); stroke-dasharray: 3 3; stroke-width: 1; }
+.cc svg text.cc-tick, .cc .cc-tick { fill: var(--cds-text-secondary); font-size: var(--cds-font-size-caption); font-family: var(--font-anthropic-sans); }
+.cc-ring { stroke: var(--color-panel); stroke-width: 2; }
+.cc-dot { stroke: var(--color-panel); stroke-width: 1; fill-opacity: 0.85; }
+.cc-selring { fill: none; stroke: var(--color-fg); stroke-width: 2; }
+.cc-fit { fill: none; stroke: var(--color-fg); stroke-width: 2; stroke-dasharray: 6 4; }
+.cc svg text.cc-fit-label { fill: var(--color-fg); font-weight: var(--cds-font-weight-medium); }
+.cc-ci { stroke-width: 3; stroke-linecap: round; }
+.cc-coef-dot { stroke: var(--color-panel); stroke-width: 2; }
+.cc-zero-line { stroke: var(--cds-chart-reference); stroke-dasharray: 3 3; }
+.cc svg text.cc-coef-label { fill: var(--color-fg); font-size: var(--cds-font-size-caption); font-family: var(--font-anthropic-sans); }
+.cc-tip { position: absolute; z-index: 5; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: 6px 9px; font-size: var(--cds-font-size-caption); color: var(--cds-text-secondary); white-space: nowrap; }
+.cc-tip-h { color: var(--color-fg); font-weight: var(--cds-font-weight-medium); margin-bottom: 2px; }
+.cc-detail dl { display: grid; grid-template-columns: auto 1fr; gap: 2px var(--cds-gap-sm); font-size: var(--cds-font-size-caption); margin: 0 0 var(--cds-gap-sm); }
+.cc-detail dt { color: var(--color-fg-muted); }
+.cc-detail dd { margin: 0; }
+.cc-glist { list-style: none; padding: 0; margin: 0; font-size: var(--cds-font-size-caption); }
+.cc-glist li { display: flex; gap: 6px; align-items: center; margin: 3px 0; }
+.cc-tablewrap { overflow-x: auto; }
+.cc table { border-collapse: collapse; width: 100%; font-size: var(--cds-font-size-caption); }
+.cc th, .cc td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--color-border-line); }
+.cc th { color: var(--color-fg-muted); font-weight: var(--cds-font-weight-medium); }
+.cc .cc-num { text-align: right; font-variant-numeric: tabular-nums; }
+.cc tbody[data-draw="ranked"] tr, .cc tbody[data-draw="compare-table"] tr { cursor: pointer; }
+.cc tbody tr:hover { background: var(--color-bg); }
+.cc tr.cc-row-sel td { font-weight: var(--cds-font-weight-medium); background: var(--color-bg); }
+.cc-methods { max-width: 78ch; }
+.cc-methods li { margin-bottom: var(--cds-gap-xs); line-height: 1.5; }
+.cc-methods code { font-size: 0.92em; }
+.cc-methods table { margin: var(--cds-gap-sm) 0; }
+.cc-cell.cc-prov:not(.cc-zero) { fill-opacity: 0.72; }
+.cc-provbar { fill: none; stroke: var(--color-fg-muted); stroke-dasharray: 3 2; stroke-width: 1; }
+.cc-provdot { fill: var(--color-panel); stroke-width: 2; }
+.cc-sel-year { stroke: var(--color-fg); stroke-opacity: 0.5; stroke-width: 1.5; }
+.cc-provtxt { font-style: italic; color: var(--color-fg-muted); }
+.cc-chip { display: inline-block; border: 1px dashed var(--color-warn); color: var(--color-fg); border-radius: 999px; padding: 1px 8px; font-size: var(--cds-font-size-caption); vertical-align: middle; }
+.cc-note { border-left: 3px solid var(--color-warn); padding: 4px 10px; margin: var(--cds-gap-xs) 0 var(--cds-gap-sm); font-size: var(--cds-font-size-caption); }
+.cc-note .cc-btn { margin-left: 6px; }
+.cc-stat { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-heading); font-variant-numeric: tabular-nums; }
+.cc-callout { font-family: var(--font-anthropic-serif); font-size: clamp(18px, 2.2vw, 22px); line-height: 1.35; max-width: 52ch; margin-bottom: var(--cds-gap-sm); }
+.cc-callout b { font-weight: 400; border-bottom: 2px solid var(--cc-c, var(--color-fg)); font-variant-numeric: tabular-nums; }
+.cc-tablewrap.cc-scroll { max-height: 320px; overflow-y: auto; }
+@media (prefers-reduced-motion: no-preference) {
+  .cc-cell { transition: fill 0.35s ease, fill-opacity 0.35s ease; }
+  .cc-card { transition: border-color 0.2s ease, transform 0.2s ease; }
+  .cc-card:hover { border-color: var(--color-fg-muted); }
+  .cc-panel:not([hidden]) { animation: cc-in 0.35s ease both; }
+  @keyframes cc-in { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+}
+@media print { .cc-tabs, .cc-play, .cc-clear, .cc-eras { display: none; } .cc-controls { position: static; } #methods { break-before: page; } }
+</style>
+
+<div class="cc">
+  <header class="cc-hero" id="hero" data-c="0" data-c2="1">
+    <div class="cc-eyebrow">Colombia · 1960–2024 · municipality level</div>
+    <div class="cc-hero-grid">
+      <div>
+        <h1 id="title">Coca and violence against civilians in Colombia, by municipality</h1>
+        <div class="cc-banner" id="sim-note" role="note"><strong>Simulated data.</strong> <span>Every number here is made up to have the shape of the real sources. The map is schematic.</span></div>
+        <p class="cc-take" id="takeaway"><span data-note="hascoca">In <b data-draw="yr">—</b>, the simulated panel has <b data-draw="k-coca" data-source="headline" data-field="coca_ha" data-row="0">—</b> hectares of coca.</span><span data-note="nococa" hidden>There is no coca estimate for <b data-draw="yr">—</b>: the satellite survey runs 1999–2023.</span> <span data-note="covered">That year <b data-draw="grp">—</b> killed <b data-draw="k-deaths" data-source="headline" data-field="deaths" data-row="0">—</b> civilians, according to <b data-draw="srcname">—</b><span class="cc-chip" style="margin-left: 6px" data-note="prov" hidden>provisional</span>; state forces killed <b data-draw="k-state" data-source="headline" data-field="state_deaths" data-row="0">—</b>.</span><span data-note="uncovered" hidden><b data-draw="srcname">—</b> doesn’t cover that year.</span><span data-note="both"> <b data-draw="k-share" data-source="headline" data-field="share_deaths_in_coca_pct" data-row="0">—</b> of those deaths happened in coca-growing municipalities.</span></p>
+      </div>
+      <div>
+        <div class="cc-bigyear" data-draw="yr" aria-hidden="true">—</div>
+        <div class="cc-era-now">
+          <p class="cc-era-text" data-from="1960" data-to="1977" hidden><b>Guerrillas take root, 1960–77</b><span class="cc-muted">After La Violencia, the FARC and ELN form in 1964 in the rural south and Santander. Killings of civilians are fewer and local. No coca economy to speak of yet.</span></p>
+          <p class="cc-era-text" data-from="1978" data-to="1989" hidden><b>Dirty war, 1978–89</b><span class="cc-muted">The 1978 Security Statute widens military powers; cocaine money arrives; early paramilitary groups form around ranchers and traffickers. Killings by state forces and paramilitaries climb.</span></p>
+          <p class="cc-era-text" data-from="1990" data-to="1996" hidden><b>Wider war, 1990–96</b><span class="cc-muted">The new constitution (1991) and failed talks. Guerrillas expand into frontier regions as coca moves in from Peru and Bolivia.</span></p>
+          <p class="cc-era-text" data-from="1997" data-to="2005" hidden><b>Paramilitary peak, 1997–2005</b><span class="cc-muted">The AUC forms in 1997 and massacres soar; Plan Colombia (2000) brings aerial spraying. The worst years for civilians in every source.</span></p>
+          <p class="cc-era-text" data-from="2006" data-to="2012" hidden><b>Security push, 2006–12</b><span class="cc-muted">AUC demobilisation ends in 2006; successor groups such as the Clan del Golfo appear. The “false positives” killings by the army peak in 2006–08.</span></p>
+          <p class="cc-era-text" data-from="2013" data-to="2016" hidden><b>Peace talks, 2013–16</b><span class="cc-muted">FARC–government talks in Havana; a ceasefire cuts violence sharply. Coca starts to climb again as spraying ends in 2015.</span></p>
+          <p class="cc-era-text" data-from="2017" data-to="2024" hidden><b>After the accord, 2017–24</b><span class="cc-muted">The FARC disarms; dissident fronts, the ELN and the Clan del Golfo fight over its old coca areas. Killings of social leaders rise; coca reaches record highs.</span></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="cc-tl-wrap">
+      <div class="cc-eras" role="group" aria-label="Jump to a period">
+        <button class="cc-era" type="button" data-year="1965" data-from="1960" data-to="1977" aria-pressed="false">1960s–70s</button>
+        <button class="cc-era" type="button" data-year="1985" data-from="1978" data-to="1989" aria-pressed="false">Dirty war</button>
+        <button class="cc-era" type="button" data-year="1993" data-from="1990" data-to="1996" aria-pressed="false">Early 90s</button>
+        <button class="cc-era" type="button" data-year="2001" data-from="1997" data-to="2005" aria-pressed="false">Paramilitary peak</button>
+        <button class="cc-era" type="button" data-year="2007" data-from="2006" data-to="2012" aria-pressed="false">False positives</button>
+        <button class="cc-era" type="button" data-year="2015" data-from="2013" data-to="2016" aria-pressed="false">Peace talks</button>
+        <button class="cc-era" type="button" data-year="2023" data-from="2017" data-to="2024" aria-pressed="false">After the accord</button>
+      </div>
+      <div class="cc-timeline" id="timeline" data-draw="timeline" data-source="national"></div>
+      <p class="cc-muted">Bars: civilians killed by <span data-draw="grp">—</span> each year in <span data-draw="srcname">—</span>. Shaded area: national coca hectares (1999–2023 only). Click or drag across the timeline to move the whole page to a year.</p>
+    </div>
+  </header>
+
+  <div class="cc-tabs" role="tablist">
+    <button class="cc-tab" role="tab" data-tab="explore" aria-selected="true">Dashboard</button>
+    <button class="cc-tab" role="tab" data-tab="methods" aria-selected="false">Methods</button>
+  </div>
+
+  <section id="explore" class="cc-panel">
+    <div class="cc-controls" id="filters">
+      <div class="cc-ctl">Map shows
+        <div class="cc-seg" role="group" aria-label="Map measure">
+          <button data-mode="coca" aria-pressed="false">Coca</button>
+          <button data-mode="deaths" aria-pressed="false">Deaths</button>
+          <button data-mode="both" aria-pressed="true">Both</button>
+        </div>
+      </div>
+      <label class="cc-ctl">Perpetrator
+        <select class="dash-select cc-group" aria-label="Perpetrator">
+          <option value="all">All armed actors, including the state</option>
+          <option value="nonstate">Non-state armed groups only</option>
+          <option value="state">State forces (army, police)</option>
+          <option value="guerrilla">Guerrilla (FARC, ELN, FARC dissidents)</option>
+          <option value="para">Paramilitary &amp; successor (AUC, Clan del Golfo)</option>
+          <option value="farc">FARC</option>
+          <option value="eln">ELN</option>
+          <option value="dis">FARC dissidents</option>
+          <option value="auc">Paramilitaries (AUC and earlier)</option>
+          <option value="cdg">Clan del Golfo (AGC)</option>
+        </select>
+      </label>
+      <label class="cc-ctl">Violence source
+        <select class="dash-select cc-src" aria-label="Violence source">
+          <option value="ged">UCDP GED (1989–2024; 2024 provisional)</option>
+          <option value="obs">CNMH Observatorio (1960–2023)</option>
+          <option value="acled">ACLED (2018–2024)</option>
+          <option value="indepaz">Indepaz (2016–2024)</option>
+        </select>
+      </label>
+      <div class="cc-ctl">Year
+        <div class="cc-yearrow">
+          <input type="range" class="cc-year" min="1960" max="2024" step="1" value="2023" aria-label="Year">
+          <b data-draw="yr">—</b>
+          <button class="cc-btn cc-play" type="button"><span class="cc-play-off">▶ Play from 1960</span><span class="cc-play-on" hidden>❚❚ Pause</span></button>
+        </div>
+      </div>
+    </div>
+
+    <div class="cc-kpis">
+      <div class="cc-card cc-kpi" id="kpi-coca" data-c="0" data-embeddable>
+        <div class="cc-muted">Coca, national (ha) · <span data-draw="yr">—</span></div>
+        <span class="cc-big" data-draw="k-coca" data-source="headline" data-field="coca_ha" data-row="0">—</span>
+        <div class="cc-muted"><span data-draw="k-coca-chg" data-source="headline" data-field="coca_change_pct" data-row="0">—</span> vs <span data-draw="prev-yr">—</span> · in <span data-draw="k-munis" data-source="headline" data-field="munis_with_coca" data-row="0">—</span> municipalities</div>
+        <div class="cc-spark" data-draw="spark-coca" data-source="national"></div>
+      </div>
+      <div class="cc-card cc-kpi" id="kpi-deaths" data-c="1" data-embeddable>
+        <div class="cc-muted">Civilians killed · <span data-draw="srcname">—</span></div>
+        <span class="cc-big" data-draw="k-deaths" data-source="headline" data-field="deaths" data-row="0">—</span>
+        <div class="cc-muted"><span data-draw="k-deaths-chg" data-source="headline" data-field="deaths_change_pct" data-row="0">—</span> vs <span data-draw="prev-yr">—</span> · by <span data-draw="grp">—</span></div>
+        <div class="cc-spark" data-draw="spark-deaths" data-source="national"></div>
+      </div>
+      <div class="cc-card cc-kpi" id="kpi-state" data-c="6" data-embeddable>
+        <div class="cc-muted">Civilians killed by state forces</div>
+        <span class="cc-big" data-draw="k-state" data-source="headline" data-field="state_deaths" data-row="0">—</span>
+        <div class="cc-muted"><span data-draw="k-state-share" data-source="headline" data-field="state_share_pct" data-row="0">—</span> of all civilian deaths that year</div>
+        <div class="cc-spark" data-draw="spark-state" data-source="national"></div>
+      </div>
+      <div class="cc-card cc-kpi" id="kpi-share" data-c="3" data-embeddable>
+        <div class="cc-muted">Share of those deaths in coca municipalities</div>
+        <span class="cc-big" data-draw="k-share" data-source="headline" data-field="share_deaths_in_coca_pct" data-row="0">—</span>
+        <div class="cc-muted">needs a coca estimate for the year (1999–2023)</div>
+      </div>
+    </div>
+
+    <div class="cc-section-head"><span class="cc-num-badge">01</span><h2>Where</h2></div>
+    <div class="cc-row">
+      <div class="cc-card cc-map-card" id="map-card" data-embeddable>
+        <h2>Map of municipalities, <span data-draw="yr">—</span></h2>
+        <div class="cc-legend" data-legend="coca" hidden><span>Coca (ha)</span><span class="cc-ramp"><i style="background:#cce3fd"></i><i style="background:#84b9f3"></i><i style="background:#338ced"></i><i style="background:#1b64be"></i><i style="background:#0e3d7e"></i></span><span>10–99 · 100–499 · 500–1,499 · 1,500–3,999 · 4,000+</span></div>
+        <div class="cc-legend" data-legend="deaths" hidden><span>Civilian deaths</span><span class="cc-ramp"><i style="background:#fde0cc"></i><i style="background:#f9b48a"></i><i style="background:#f47230"></i><i style="background:#c4511a"></i><i style="background:#8a3510"></i></span><span>1 · 2–3 · 4–6 · 7–12 · 13+</span></div>
+        <div class="cc-bivwrap" data-legend="both">
+          <div class="cc-biv" aria-label="Two-colour legend: coca across, deaths up">
+            <span class="cc-ylab">Deaths →</span>
+            <i style="background:#be64ac"></i><i style="background:#8c62aa"></i><i style="background:#3b4994"></i>
+            <i style="background:#dfb0d6"></i><i style="background:#a5add3"></i><i style="background:#5698b9"></i>
+            <i style="background:#e8e8e8"></i><i style="background:#ace4e4"></i><i style="background:#5ac8c8"></i>
+            <span></span><span class="cc-xlab">Coca →</span>
+          </div>
+          <div class="cc-muted">Coca: none · 10–499 ha · 500+ ha<br>Deaths: none · 1–2 · 3+<br>Dark blue-violet = high coca and high violence.</div>
+        </div>
+        <p class="cc-note" data-note="prov" hidden>Provisional: this source’s figures for <span data-draw="yr">—</span> are not final and are likely to rise as late reports come in.</p>
+        <p class="cc-note" data-note="nococa" hidden>No municipal coca estimate for <span data-draw="yr">—</span>: the satellite survey runs 1999–2023. The map shows civilian deaths only.</p>
+        <p class="cc-note" data-note="uncovered" hidden><span data-draw="srcname">—</span> doesn’t cover <span data-draw="yr">—</span>, so the map shows coca only, or nothing before 1999.<button class="cc-btn cc-to-obs" type="button" data-note="suggestobs" hidden>Switch to the Observatorio (from 1960)</button></p>
+        <div class="cc-mapbox" data-draw="map" data-source="munis coca violence"></div>
+        <p class="cc-muted">Point at a cell for its numbers; click one to open it in the panel. Faint cells have neither coca nor recorded deaths that year.</p>
+      </div>
+
+      <div class="cc-card cc-detail" id="detail" data-embeddable>
+        <h2>Municipality detail</h2>
+        <p class="cc-muted cc-detail-empty">Click a municipality on the map, scatter plot or table to see its coca and violence since 1960 and who did the killing.</p>
+        <div class="cc-detail-body" hidden>
+          <p><b data-draw="d-name">—</b><br><span class="cc-muted" data-draw="d-dept">—</span></p>
+          <dl><dt>Main perpetrator, 1960–2023</dt><dd data-draw="d-bloc">—</dd></dl>
+          <h3>Coca (ha) by year</h3>
+          <div class="cc-chart" data-draw="d-coca" data-source="muni_series"></div>
+          <h3>Civilian deaths by year, <span data-draw="grp">—</span></h3>
+          <div class="cc-chart" data-draw="d-deaths" data-source="muni_series"></div>
+          <p class="cc-muted">Source: <span data-draw="srcname">—</span>. Colours as in the national chart below. Faded bars with a dashed outline are provisional.</p>
+          <h3>Deaths here in each source, <span data-draw="grp">—</span></h3>
+          <div class="cc-legend">
+            <span><i class="cc-sw" data-c="0"></i>UCDP GED</span>
+            <span><i class="cc-sw" data-c="1"></i>Observatorio</span>
+            <span><i class="cc-sw" data-c="2"></i>ACLED</span>
+            <span><i class="cc-sw" data-c="3"></i>Indepaz</span>
+          </div>
+          <div class="cc-chart" data-draw="d-sources" data-source="muni_series"></div>
+          <h3>Who killed civilians here</h3>
+          <ul class="cc-glist" data-draw="d-groups" data-source="muni_series"></ul>
+          <p><button class="cc-btn cc-clear" type="button">Clear selection</button></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="cc-section-head"><span class="cc-num-badge">02</span><h2>How strongly they move together</h2></div>
+    <div class="cc-row">
+      <div class="cc-card cc-half" id="scatter-card" data-embeddable>
+        <h2>Coca against civilian deaths, one dot per municipality, <span data-draw="yr">—</span></h2>
+        <div class="cc-legend">
+          <span><i class="cc-sw" data-c="0"></i>Guerrilla</span>
+          <span><i class="cc-sw" data-c="1"></i>Paramilitary &amp; successor</span>
+          <span><i class="cc-sw" data-c="2"></i>State forces</span>
+          <span><i class="cc-sw" data-c="muted"></i>None recorded</span>
+          <span>· colour = main perpetrator there, 1960–2023 · dashed = OLS fit</span>
+        </div>
+        <div class="cc-scatter" data-draw="scatter" data-source="munis coca violence regression"></div>
+        <p class="cc-muted">This year alone: β = <b data-draw="cx-coef" data-source="reg_head" data-field="cross_coef" data-row="0">—</b> across <span data-draw="cx-n" data-source="reg_head" data-field="cross_n" data-row="0">—</span> municipalities (log deaths on log coca). The fit includes municipalities with neither coca nor deaths, which the plot leaves out, so it sits below most dots. Simulated data.</p>
+      </div>
+      <div class="cc-card cc-half" id="reg-card" data-c="0" data-embeddable>
+        <h2>Regression of civilian deaths on coca, five models</h2>
+        <p class="cc-callout">Within a municipality, a year with twice the coca goes with about <b data-draw="fe-pct" data-source="reg_head" data-field="fe_pct_per_doubling" data-row="0">—</b> more civilian deaths (β = <span data-draw="fe-coef" data-source="reg_head" data-field="fe_coef" data-row="0">—</span>, 95% CI <span data-draw="fe-lo" data-source="reg_head" data-field="fe_ci_lo" data-row="0">—</span> to <span data-draw="fe-hi" data-source="reg_head" data-field="fe_ci_hi" data-row="0">—</span>).</p>
+        <div class="cc-chart" data-draw="coefplot" data-source="regression"></div>
+        <p class="cc-muted">Dots: coefficient on log(1 + coca ha) with a 95% interval; outcome log(1 + deaths by <span data-draw="grp">—</span>, <span data-draw="srcname">—</span>). Panel models use every year that source and the coca survey share, with errors clustered by municipality. The highlighted row is the headline. Association, not cause: see Methods.</p>
+        <div class="cc-tablewrap">
+          <table data-source="regression" data-row-key="model">
+            <thead><tr>
+              <th data-field="label">Model</th>
+              <th data-field="years">Years</th>
+              <th data-field="coef" class="cc-num">β</th>
+              <th data-field="ci_lo" class="cc-num">95% low</th>
+              <th data-field="ci_hi" class="cc-num">95% high</th>
+              <th data-field="r2" class="cc-num">R²</th>
+              <th data-field="n" class="cc-num">N</th>
+            </tr></thead>
+            <tbody data-draw="reg-table"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="cc-section-head"><span class="cc-num-badge">03</span><h2>Over sixty years</h2></div>
+    <div class="cc-card" id="trend-deaths-card" data-embeddable style="margin-bottom: var(--cds-gap-md)">
+      <h2>Civilians killed by year and perpetrator, <span data-draw="srcname">—</span>, 1960–2024</h2>
+      <div class="cc-legend">
+        <span><i class="cc-sw" data-c="0"></i>FARC</span>
+        <span><i class="cc-sw" data-c="1"></i>ELN</span>
+        <span><i class="cc-sw" data-c="2"></i>FARC dissidents</span>
+        <span><i class="cc-sw" data-c="3"></i>Paramilitaries</span>
+        <span><i class="cc-sw" data-c="4"></i>Clan del Golfo</span>
+        <span><i class="cc-sw" data-c="6"></i>State forces</span>
+        <span><i class="cc-sw" data-c="5"></i>Other armed groups</span>
+        <span><i class="cc-sw" data-c="muted"></i>Unattributed</span>
+      </div>
+      <div class="cc-chart" data-draw="trend-deaths" data-source="national" style="min-height: 240px"></div>
+      <p class="cc-muted">Shaded bands mark the periods named above. Blank years are outside the source’s coverage: only the Observatorio reaches back to 1960, UCDP starts in 1989. UCDP drops any actor below 25 civilian deaths in a year. Click a year to move the page to it.</p>
+    </div>
+
+    <div class="cc-row">
+      <div class="cc-card cc-half" id="trend-coca-card" data-embeddable>
+        <h2>National coca hectares by year, 1999–2023</h2>
+        <div class="cc-chart" data-draw="trend-coca" data-source="national" style="min-height: 190px"></div>
+        <p class="cc-muted">Before 1999 there is no satellite census; earlier estimates are national guesses, not municipal data.</p>
+      </div>
+      <div class="cc-card cc-half" id="compare-card" data-embeddable>
+        <h2>Civilians killed by year in each source, <span data-draw="grp">—</span></h2>
+        <p class="cc-take">Over 1989–2015 the Observatorio records <span class="cc-stat" data-draw="ratio-pre" data-source="undercount" data-field="ratio_1989_2015" data-row="0">—</span>× as many civilian deaths as UCDP; from 2017 on, <span class="cc-stat" data-draw="ratio-post" data-source="undercount" data-field="ratio_2017_on" data-row="0">—</span>×.</p>
+        <div class="cc-legend">
+          <span><i class="cc-sw" data-c="0"></i>UCDP GED</span>
+          <span><i class="cc-sw" data-c="1"></i>Observatorio</span>
+          <span><i class="cc-sw" data-c="2"></i>ACLED</span>
+          <span><i class="cc-sw" data-c="3"></i>Indepaz</span>
+          <span>· dashed = provisional</span>
+        </div>
+        <div class="cc-chart" data-draw="compare" data-source="by_source" style="min-height: 240px"></div>
+      </div>
+    </div>
+
+    <div class="cc-row">
+      <div class="cc-card cc-half" id="compare-table-card" data-embeddable>
+        <h2>Civilian deaths by source, table</h2>
+        <div class="cc-tablewrap cc-scroll">
+          <table data-source="by_source" data-row-key="year">
+            <thead><tr>
+              <th data-field="year">Year</th>
+              <th data-field="ged" class="cc-num">UCDP</th>
+              <th data-field="obs" class="cc-num">Observatorio</th>
+              <th data-field="acled" class="cc-num">ACLED</th>
+              <th data-field="indepaz" class="cc-num">Indepaz</th>
+              <th data-field="obs_to_ged" class="cc-num">Obs ÷ UCDP</th>
+            </tr></thead>
+            <tbody data-draw="compare-table"></tbody>
+          </table>
+        </div>
+        <p class="cc-muted">Italic = provisional. — = not covered. Click a row to move the page to that year.</p>
+      </div>
+      <div class="cc-card cc-half" id="ranked-card" data-embeddable>
+        <h2><span data-sort="coca">Municipalities with the most coca</span><span data-sort="deaths" hidden>Municipalities with the most civilian deaths</span>, <span data-draw="yr">—</span></h2>
+        <div class="cc-tablewrap cc-scroll">
+          <table data-source="ranked" data-row-key="muni_id">
+            <thead><tr>
+              <th data-field="name">Municipality</th>
+              <th data-field="department">Department</th>
+              <th data-field="coca_ha" class="cc-num">Coca (ha)</th>
+              <th data-field="deaths" class="cc-num">Deaths</th>
+              <th data-field="main_bloc">Main perpetrator</th>
+            </tr></thead>
+            <tbody data-draw="ranked"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="methods" class="cc-panel cc-methods" hidden>
+    <h2>Methods</h2>
+    <p>The unit of analysis is the municipality-year, 1960–2024. Each row gives a municipality’s coca hectares (where measured) and the civilians killed there that year, split by perpetrator, in each violence source.</p>
+
+    <h3>Sources and how far back they go</h3>
+    <table>
+      <thead><tr><th>Source</th><th>Years</th><th>What it adds</th><th>Watch out for</th></tr></thead>
+      <tbody>
+        <tr><td>CNMH Observatorio de Memoria y Conflicto</td><td>1958 on (1960–2023 here)</td><td>The only municipal series that reaches the 1960s; no death threshold; codes state forces as perpetrators</td><td>Early decades rebuilt from archives and testimony, so far more deaths are unattributed and some are missed; released with a lag</td></tr>
+        <tr><td>UCDP GED, one-sided violence</td><td>1989 on (Candidate for the latest year)</td><td>Consistent, documented, georeferenced; the backbone for 1989 on</td><td>25-death-a-year threshold per actor; killings disguised as combat deaths are usually missing</td></tr>
+        <tr><td>UNODC / SIMCI coca census</td><td>1999 on (municipal from about 2001)</td><td>Hectares per municipality from satellite images</td><td>Nothing before 1999, so every coca measure, the share-in-coca figure, the scatter and the regression stop there</td></tr>
+        <tr><td>ACLED</td><td>2018 on</td><td>Weekly, no threshold, catches small and new groups</td><td>Press-based, many perpetrators unidentified, short series</td></tr>
+        <tr><td>Indepaz</td><td>2016 on</td><td>Near real time; massacres and killings of social leaders</td><td>Most deaths unattributed; narrower definition</td></tr>
+      </tbody>
+    </table>
+    <p>Boundaries: DANE Marco Geoestadístico Nacional (MGN) municipal polygons for the spatial join. Over six decades many municipalities were created by splitting older ones, so fix one boundary vintage and merge later splits back into their parent for the whole panel (or back-allocate and say how).</p>
+
+    <h3>Building the table</h3>
+    <ol>
+      <li>Filter GED to Colombia and <code>type_of_violence = 3</code>. Keep the <code>best</code> estimate and carry <code>low</code> and <code>high</code> for sensitivity checks.</li>
+      <li>Keep events located to a municipality or finer (<code>where_prec</code> 1–3); report how many deaths the rest drop, by year and actor.</li>
+      <li>Point-in-polygon join every source’s events to MGN municipalities, giving each a DIVIPOLA code.</li>
+      <li>Sum deaths by municipality, year, perpetrator and source. Every municipality-year a source covers gets an explicit zero; years it doesn’t cover stay blank, never zero.</li>
+      <li>Join to SIMCI on DIVIPOLA code and year. Within 1999–2023, municipalities SIMCI never lists get zero hectares; outside it coca is missing.</li>
+    </ol>
+
+    <h3>Coding the perpetrators</h3>
+    <table>
+      <thead><tr><th>Category</th><th>Groups</th><th>Active</th></tr></thead>
+      <tbody>
+        <tr><td>Guerrilla</td><td>FARC, ELN, FARC dissident fronts</td><td>FARC 1964–2016; ELN from 1964; dissidents from 2017</td></tr>
+        <tr><td>Paramilitary</td><td>Self-defence groups of the 1980s, then the AUC and its blocs</td><td>early 1980s to the 2003–06 demobilisation</td></tr>
+        <tr><td>Successor</td><td>Clan del Golfo (AGC / Urabeños) and other post-demobilisation groups</td><td>from about 2006</td></tr>
+        <tr><td>State forces</td><td>Army, police and other state security bodies</td><td>throughout</td></tr>
+      </tbody>
+    </table>
+
+    <h3>Civilians killed by state forces</h3>
+    <p>State killings of civilians need their own handling. The largest episode is the “false positives” (<i>falsos positivos</i>): civilians killed by army units and presented as guerrillas killed in combat, concentrated in 2002–2008. The Special Jurisdiction for Peace (JEP) has put the total for those years at about 6,400. Because these deaths were recorded as combat kills at the time, event datasets built from contemporary reports, including UCDP, largely miss them or count them as battle deaths. The Observatorio and JEP case files are the better source, and they are revised as cases are investigated.</p>
+    <ul>
+      <li>Count state killings in their own category and never fold them into “other”. The dashboard includes them in “All armed actors” and lets you exclude them with “Non-state armed groups only”.</li>
+      <li>Expect the state series to grow as investigations finish; flag the latest JEP figures as provisional in the same way as the latest year of any source.</li>
+      <li>State killings and coca are linked in a specific way: eradication and counter-narcotics operations put soldiers in coca areas, and body-count incentives in the 2000s rewarded reported kills. Analyse this separately from killings by armed groups competing for coca.</li>
+    </ul>
+
+    <h3>The regression</h3>
+    <p>The model is <code>log(1 + deaths<sub>it</sub>) = α + β·log(1 + coca<sub>it</sub>) + controls + ε<sub>it</sub></code>, estimated by ordinary least squares for the chosen perpetrator and source. It runs on every simulated municipality, including those with no coca and no deaths.</p>
+    <ol>
+      <li><b>Chosen year only:</b> one cross-section with heteroskedasticity-robust (HC1) errors. This is the dashed curve on the scatter.</li>
+      <li><b>Pooled:</b> every year both coca and the source exist, with no fixed effects; errors clustered by municipality.</li>
+      <li><b>Year fixed effects:</b> removes national swings such as the post-2016 drop, so β compares municipalities within a year.</li>
+      <li><b>Municipality and year fixed effects:</b> the headline. It compares each municipality with itself in years with more or less coca, so fixed traits such as remoteness or terrain drop out.</li>
+      <li><b>Same, coca lagged one year:</b> asks whether last year’s coca predicts this year’s deaths. It reduces, but does not remove, the problem that violence also moves coca.</li>
+    </ol>
+    <p>Reading β: with both sides in logs, doubling coca goes with roughly 2<sup>β</sup> − 1 more in (1 + deaths). Because of the +1 that is not exactly a percentage change in deaths, especially where deaths are near zero. For the dissertation, also fit a Poisson pseudo-maximum-likelihood model with the same fixed effects, which handles the many zeros properly, and report both.</p>
+    <p>None of these models identify a cause. Remoteness, weak state presence, terrain and the location of armed groups shape both coca and violence, and the fixed effects remove only what doesn’t change over time. A causal claim needs a source of variation in coca that doesn’t come from violence, such as world cocaine prices interacted with local suitability, or the timing of eradication and spraying decisions.</p>
+
+    <h3>Limitations</h3>
+    <ul>
+      <li><b>UCDP undercounts.</b> GED drops any actor below 25 civilian deaths a year, so small and new groups vanish. This bites hardest after 2016. Report the Observatorio alongside.</li>
+      <li><b>The early decades are thin.</b> Before the 1990s, records come mostly from later reconstruction. Trends in the 1960s–80s mix real change with changes in what got written down.</li>
+      <li><b>Causation runs both ways.</b> See the regression notes above.</li>
+      <li><b>Coca figures are satellite estimates.</b> One set of images a year misses short-lived planting and miscounts small or intercropped plots.</li>
+      <li><b>Location precision.</b> Dropping events placed only to a department biases counts toward places with better reporting.</li>
+      <li><b>Class breaks shape the map.</b> Check that a pattern survives other breaks before calling it one.</li>
+    </ul>
+
+    <h3>About the simulated data on this page</h3>
+    <p>The 1,122 municipalities are random points, denser in the Andes and on the Caribbean coast, each given to the nearest department. Coca comes from twelve hotspots whose weights shift over 1999–2023, scaled each year to roughly UNODC’s published national totals. Each perpetrator has its own zones and a stylised national path across 1960–2024 (for example, FARC and ELN from 1964, paramilitaries from the early 1980s, a state-forces peak in 2006–08). Deaths are drawn around those paths, more often where coca is present. The sources are drawn from that one hidden set of events, each with its own years, detection rate and share of unattributed deaths, and UCDP misses most state killings. The patterns, including the positive regression slopes, are built in on purpose and prove nothing.</p>
+  </section>
+</div>
+<footer class="cc cc-footer">
+  <p><b>All figures on this page are simulated.</b> They are shaped like UNODC/SIMCI coca estimates and civilian-death counts from UCDP GED, the CNMH Observatorio de Memoria y Conflicto, ACLED and Indepaz, but none are real. The map is schematic: one cell per simulated municipality, not DANE boundaries. See the Methods tab for how the data was made and how to swap in the real files.</p>
+  <p>The page state (year, source, perpetrator, map mode and chosen municipality) is kept in the address, so a link reopens the same view.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

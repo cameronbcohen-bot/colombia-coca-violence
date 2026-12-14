@@ -1,0 +1,1123 @@
+muni_id,name,department,lon,lat,main_group,main_bloc
+76001,Valle del Cauca · M001,Valle del Cauca,-76.625,3.541,farc,Guerrilla
+73001,Tolima · M001,Tolima,-74.48,3.589,farc,Guerrilla
+05001,Antioquia · M001,Antioquia,-75.418,6.82,auc,Paramilitary & successor
+20001,Cesar · M001,Cesar,-74.042,9.376,auc,Paramilitary & successor
+18001,Caquetá · M001,Caquetá,-73.518,0.274,farc,Guerrilla
+17001,Caldas · M001,Caldas,-75.267,5.431,auc,Paramilitary & successor
+20002,Cesar · M002,Cesar,-73.116,8.85,eln,Guerrilla
+73002,Tolima · M002,Tolima,-74.955,4.447,farc,Guerrilla
+41001,Huila · M001,Huila,-74.435,2.855,farc,Guerrilla
+25001,Cundinamarca · M001,Cundinamarca,-74.442,4.499,auc,Paramilitary & successor
+18002,Caquetá · M002,Caquetá,-74.516,1.855,farc,Guerrilla
+68001,Santander · M001,Santander,-74.371,7.22,eln,Guerrilla
+23001,Córdoba · M001,Córdoba,-75.485,8.046,auc,Paramilitary & successor
+66001,Risaralda · M001,Risaralda,-75.909,5.613,state,State forces
+41002,Huila · M002,Huila,-75.699,1.818,state,State forces
+13001,Bolívar · M001,Bolívar,-74.323,7.959,auc,Paramilitary & successor
+20003,Cesar · M003,Cesar,-73.457,9.567,auc,Paramilitary & successor
+41003,Huila · M003,Huila,-75.283,2.889,farc,Guerrilla
+27001,Chocó · M001,Chocó,-76.345,5.584,eln,Guerrilla
+23002,Córdoba · M002,Córdoba,-75.171,8.177,state,State forces
+68002,Santander · M002,Santander,-74.268,6.467,auc,Paramilitary & successor
+76002,Valle del Cauca · M002,Valle del Cauca,-76.449,4.521,farc,Guerrilla
+50001,Meta · M001,Meta,-73.708,3.585,auc,Paramilitary & successor
+73003,Tolima · M003,Tolima,-75.437,3.935,farc,Guerrilla
+25002,Cundinamarca · M002,Cundinamarca,-74.527,4.764,state,State forces
+73004,Tolima · M004,Tolima,-74.845,4.08,farc,Guerrilla
+05002,Antioquia · M002,Antioquia,-75.608,7.511,auc,Paramilitary & successor
+13002,Bolívar · M002,Bolívar,-73.979,9.034,auc,Paramilitary & successor
+52001,Nariño · M001,Nariño,-78.549,1.961,dis,Guerrilla
+47001,Magdalena · M001,Magdalena,-74.754,10.036,auc,Paramilitary & successor
+41004,Huila · M004,Huila,-75.384,2.553,state,State forces
+50002,Meta · M002,Meta,-72.745,2.974,auc,Paramilitary & successor
+52002,Nariño · M002,Nariño,-77.638,2.16,dis,Guerrilla
+50003,Meta · M003,Meta,-74.192,2.699,auc,Paramilitary & successor
+86001,Putumayo · M001,Putumayo,-75.824,1.118,farc,Guerrilla
+18003,Caquetá · M003,Caquetá,-73.949,1.036,farc,Guerrilla
+52003,Nariño · M003,Nariño,-78.636,1.521,dis,Guerrilla
+68003,Santander · M003,Santander,-74.181,7.167,eln,Guerrilla
+23003,Córdoba · M003,Córdoba,-76.506,8.192,auc,Paramilitary & successor
+41005,Huila · M005,Huila,-74.398,2.321,farc,Guerrilla
+41006,Huila · M006,Huila,-75.388,1.937,farc,Guerrilla
+50004,Meta · M004,Meta,-73.954,3.258,auc,Paramilitary & successor
+17002,Caldas · M002,Caldas,-75.077,5.917,auc,Paramilitary & successor
+25003,Cundinamarca · M003,Cundinamarca,-74.114,4.636,farc,Guerrilla
+68004,Santander · M004,Santander,-73.657,6.435,eln,Guerrilla
+23004,Córdoba · M004,Córdoba,-75.106,7.9,auc,Paramilitary & successor
+13003,Bolívar · M003,Bolívar,-74.531,8.107,auc,Paramilitary & successor
+81001,Arauca · M001,Arauca,-71.003,6.837,eln,Guerrilla
+05003,Antioquia · M003,Antioquia,-75.99,6.92,state,State forces
+05004,Antioquia · M004,Antioquia,-75.888,6.208,state,State forces
+05005,Antioquia · M005,Antioquia,-76.069,6.533,farc,Guerrilla
+23005,Córdoba · M005,Córdoba,-77.312,8.709,auc,Paramilitary & successor
+73005,Tolima · M005,Tolima,-75.116,3.448,farc,Guerrilla
+13004,Bolívar · M004,Bolívar,-74.689,8.929,auc,Paramilitary & successor
+44001,La Guajira · M001,La Guajira,-73.007,10.703,auc,Paramilitary & successor
+76003,Valle del Cauca · M003,Valle del Cauca,-77.127,4.669,eln,Guerrilla
+20004,Cesar · M004,Cesar,-73.677,8.714,auc,Paramilitary & successor
+23006,Córdoba · M006,Córdoba,-75.859,8.339,auc,Paramilitary & successor
+05006,Antioquia · M006,Antioquia,-76.306,6.722,auc,Paramilitary & successor
+19001,Cauca · M001,Cauca,-76.475,2.802,farc,Guerrilla
+41007,Huila · M007,Huila,-75.091,1.761,farc,Guerrilla
+52004,Nariño · M004,Nariño,-77.438,1.094,dis,Guerrilla
+41008,Huila · M008,Huila,-74.782,2.06,farc,Guerrilla
+50005,Meta · M005,Meta,-72.944,3.525,auc,Paramilitary & successor
+25004,Cundinamarca · M004,Cundinamarca,-74.449,5.193,farc,Guerrilla
+08001,Atlántico · M001,Atlántico,-75.294,10.389,none,None recorded
+25005,Cundinamarca · M005,Cundinamarca,-73.367,4.474,state,State forces
+50006,Meta · M006,Meta,-73.766,2.942,auc,Paramilitary & successor
+18004,Caquetá · M004,Caquetá,-74.287,1.775,farc,Guerrilla
+13005,Bolívar · M005,Bolívar,-74.385,8.649,auc,Paramilitary & successor
+27002,Chocó · M002,Chocó,-76.219,6.412,farc,Guerrilla
+05007,Antioquia · M007,Antioquia,-74.758,6.83,auc,Paramilitary & successor
+19002,Cauca · M002,Cauca,-76.863,1.709,farc,Guerrilla
+41009,Huila · M009,Huila,-76.063,1.762,farc,Guerrilla
+41010,Huila · M010,Huila,-75.772,2.923,farc,Guerrilla
+47002,Magdalena · M002,Magdalena,-74.385,9.73,auc,Paramilitary & successor
+05008,Antioquia · M008,Antioquia,-74.705,6.422,auc,Paramilitary & successor
+47003,Magdalena · M003,Magdalena,-73.969,10.409,auc,Paramilitary & successor
+17003,Caldas · M003,Caldas,-75.401,5.256,auc,Paramilitary & successor
+17004,Caldas · M004,Caldas,-75.086,4.894,farc,Guerrilla
+99001,Vichada · M001,Vichada,-69.736,5.007,none,None recorded
+73006,Tolima · M006,Tolima,-75.337,3.718,farc,Guerrilla
+13006,Bolívar · M006,Bolívar,-74.703,7.652,auc,Paramilitary & successor
+47004,Magdalena · M004,Magdalena,-74.386,10.009,auc,Paramilitary & successor
+47005,Magdalena · M005,Magdalena,-74.912,9.908,auc,Paramilitary & successor
+76004,Valle del Cauca · M004,Valle del Cauca,-75.971,3.37,farc,Guerrilla
+70001,Sucre · M001,Sucre,-75.525,8.931,auc,Paramilitary & successor
+20005,Cesar · M005,Cesar,-73.479,9.857,auc,Paramilitary & successor
+63001,Quindío · M001,Quindío,-75.757,4.168,farc,Guerrilla
+86002,Putumayo · M002,Putumayo,-76.725,0.764,dis,Guerrilla
+41011,Huila · M011,Huila,-75.786,1.668,farc,Guerrilla
+27003,Chocó · M003,Chocó,-76.829,6.0,eln,Guerrilla
+86003,Putumayo · M003,Putumayo,-76.069,0.302,farc,Guerrilla
+41012,Huila · M012,Huila,-74.381,2.171,farc,Guerrilla
+70002,Sucre · M002,Sucre,-75.162,8.702,auc,Paramilitary & successor
+47006,Magdalena · M006,Magdalena,-73.814,10.474,auc,Paramilitary & successor
+17005,Caldas · M005,Caldas,-75.056,5.572,auc,Paramilitary & successor
+47007,Magdalena · M007,Magdalena,-73.445,10.359,auc,Paramilitary & successor
+73007,Tolima · M007,Tolima,-74.667,3.301,state,State forces
+05009,Antioquia · M009,Antioquia,-75.91,7.549,auc,Paramilitary & successor
+05010,Antioquia · M010,Antioquia,-74.864,6.712,auc,Paramilitary & successor
+41013,Huila · M013,Huila,-75.094,1.888,farc,Guerrilla
+05011,Antioquia · M011,Antioquia,-74.864,7.523,auc,Paramilitary & successor
+18005,Caquetá · M005,Caquetá,-74.704,0.53,farc,Guerrilla
+47008,Magdalena · M008,Magdalena,-74.404,9.59,auc,Paramilitary & successor
+18006,Caquetá · M006,Caquetá,-75.012,0.832,farc,Guerrilla
+97001,Vaupés · M001,Vaupés,-69.776,1.735,none,None recorded
+63002,Quindío · M002,Quindío,-76.112,4.564,farc,Guerrilla
+23007,Córdoba · M007,Córdoba,-76.585,8.557,auc,Paramilitary & successor
+70003,Sucre · M003,Sucre,-74.873,9.404,auc,Paramilitary & successor
+52005,Nariño · M005,Nariño,-76.89,1.07,farc,Guerrilla
+76005,Valle del Cauca · M005,Valle del Cauca,-75.799,3.49,farc,Guerrilla
+18007,Caquetá · M007,Caquetá,-73.568,1.317,farc,Guerrilla
+54001,Norte de Santander · M001,Norte de Santander,-72.987,8.685,eln,Guerrilla
+18008,Caquetá · M008,Caquetá,-74.82,0.548,farc,Guerrilla
+18009,Caquetá · M009,Caquetá,-74.162,2.321,auc,Paramilitary & successor
+05012,Antioquia · M012,Antioquia,-76.087,6.98,auc,Paramilitary & successor
+41014,Huila · M014,Huila,-74.666,2.594,farc,Guerrilla
+52006,Nariño · M006,Nariño,-77.774,1.005,dis,Guerrilla
+05013,Antioquia · M013,Antioquia,-74.672,6.596,auc,Paramilitary & successor
+13007,Bolívar · M007,Bolívar,-74.989,7.981,auc,Paramilitary & successor
+20006,Cesar · M006,Cesar,-73.738,9.393,auc,Paramilitary & successor
+27004,Chocó · M004,Chocó,-77.035,7.026,auc,Paramilitary & successor
+05014,Antioquia · M014,Antioquia,-74.545,7.414,auc,Paramilitary & successor
+17006,Caldas · M006,Caldas,-75.224,4.922,auc,Paramilitary & successor
+52007,Nariño · M007,Nariño,-77.883,1.18,farc,Guerrilla
+13008,Bolívar · M008,Bolívar,-74.202,8.171,auc,Paramilitary & successor
+08002,Atlántico · M002,Atlántico,-75.743,10.143,auc,Paramilitary & successor
+13009,Bolívar · M009,Bolívar,-74.389,8.97,auc,Paramilitary & successor
+17007,Caldas · M007,Caldas,-75.707,5.743,state,State forces
+73008,Tolima · M008,Tolima,-74.438,3.193,farc,Guerrilla
+17008,Caldas · M008,Caldas,-74.883,5.964,auc,Paramilitary & successor
+86004,Putumayo · M004,Putumayo,-75.699,0.284,farc,Guerrilla
+18010,Caquetá · M010,Caquetá,-74.945,1.265,farc,Guerrilla
+18011,Caquetá · M011,Caquetá,-74.406,0.796,farc,Guerrilla
+52008,Nariño · M008,Nariño,-76.729,1.273,farc,Guerrilla
+94001,Guainía · M001,Guainía,-68.423,1.827,none,None recorded
+86005,Putumayo · M005,Putumayo,-75.577,1.254,farc,Guerrilla
+50007,Meta · M007,Meta,-73.101,3.081,state,State forces
+47009,Magdalena · M009,Magdalena,-74.041,9.959,auc,Paramilitary & successor
+63003,Quindío · M003,Quindío,-75.433,4.449,farc,Guerrilla
+73009,Tolima · M009,Tolima,-74.987,4.024,farc,Guerrilla
+05015,Antioquia · M015,Antioquia,-74.97,7.36,auc,Paramilitary & successor
+18012,Caquetá · M012,Caquetá,-74.989,1.115,farc,Guerrilla
+05016,Antioquia · M016,Antioquia,-74.893,7.108,auc,Paramilitary & successor
+70004,Sucre · M004,Sucre,-74.997,9.504,auc,Paramilitary & successor
+25006,Cundinamarca · M006,Cundinamarca,-73.949,5.285,auc,Paramilitary & successor
+27005,Chocó · M005,Chocó,-76.215,5.649,eln,Guerrilla
+23008,Córdoba · M008,Córdoba,-75.257,8.501,auc,Paramilitary & successor
+41015,Huila · M015,Huila,-75.254,3.188,farc,Guerrilla
+47010,Magdalena · M010,Magdalena,-74.278,9.478,auc,Paramilitary & successor
+70005,Sucre · M005,Sucre,-75.43,9.205,auc,Paramilitary & successor
+23009,Córdoba · M009,Córdoba,-76.357,9.216,auc,Paramilitary & successor
+41016,Huila · M016,Huila,-74.729,2.241,state,State forces
+86006,Putumayo · M006,Putumayo,-76.436,0.895,dis,Guerrilla
+25007,Cundinamarca · M007,Cundinamarca,-74.364,5.374,auc,Paramilitary & successor
+17009,Caldas · M009,Caldas,-75.071,5.301,auc,Paramilitary & successor
+18013,Caquetá · M013,Caquetá,-73.832,0.73,farc,Guerrilla
+54002,Norte de Santander · M002,Norte de Santander,-73.006,7.535,eln,Guerrilla
+86007,Putumayo · M007,Putumayo,-76.297,1.156,farc,Guerrilla
+18014,Caquetá · M014,Caquetá,-73.934,0.295,farc,Guerrilla
+68005,Santander · M005,Santander,-73.662,7.565,eln,Guerrilla
+17010,Caldas · M010,Caldas,-75.046,5.172,state,State forces
+41017,Huila · M017,Huila,-75.205,2.421,state,State forces
+41018,Huila · M018,Huila,-74.286,2.351,farc,Guerrilla
+27006,Chocó · M006,Chocó,-76.671,5.919,eln,Guerrilla
+68006,Santander · M006,Santander,-72.979,6.651,eln,Guerrilla
+15001,Boyacá · M001,Boyacá,-73.62,5.465,auc,Paramilitary & successor
+18015,Caquetá · M015,Caquetá,-73.471,1.406,farc,Guerrilla
+66002,Risaralda · M002,Risaralda,-76.06,4.745,eln,Guerrilla
+50008,Meta · M008,Meta,-72.774,4.256,state,State forces
+66003,Risaralda · M003,Risaralda,-75.95,4.736,farc,Guerrilla
+15002,Boyacá · M002,Boyacá,-73.217,5.459,auc,Paramilitary & successor
+08003,Atlántico · M003,Atlántico,-75.581,10.148,auc,Paramilitary & successor
+97002,Vaupés · M002,Vaupés,-71.207,-0.119,none,None recorded
+63004,Quindío · M004,Quindío,-75.586,4.422,farc,Guerrilla
+91001,Amazonas · M001,Amazonas,-70.649,-1.247,none,None recorded
+47011,Magdalena · M011,Magdalena,-74.062,10.093,auc,Paramilitary & successor
+17011,Caldas · M011,Caldas,-74.665,6.041,auc,Paramilitary & successor
+70006,Sucre · M006,Sucre,-75.845,9.472,auc,Paramilitary & successor
+47012,Magdalena · M012,Magdalena,-74.157,9.547,auc,Paramilitary & successor
+66004,Risaralda · M004,Risaralda,-76.541,4.956,eln,Guerrilla
+20007,Cesar · M007,Cesar,-73.217,9.816,auc,Paramilitary & successor
+73010,Tolima · M010,Tolima,-74.616,3.077,farc,Guerrilla
+47013,Magdalena · M013,Magdalena,-74.418,10.4,auc,Paramilitary & successor
+99002,Vichada · M002,Vichada,-69.542,4.683,none,None recorded
+86008,Putumayo · M008,Putumayo,-75.384,0.77,farc,Guerrilla
+15003,Boyacá · M003,Boyacá,-73.03,5.019,state,State forces
+05017,Antioquia · M017,Antioquia,-75.601,6.585,auc,Paramilitary & successor
+23010,Córdoba · M010,Córdoba,-75.582,8.734,auc,Paramilitary & successor
+63005,Quindío · M005,Quindío,-75.482,4.665,farc,Guerrilla
+73011,Tolima · M011,Tolima,-74.637,3.746,farc,Guerrilla
+70007,Sucre · M007,Sucre,-75.654,9.367,auc,Paramilitary & successor
+05018,Antioquia · M018,Antioquia,-75.296,7.043,auc,Paramilitary & successor
+18016,Caquetá · M016,Caquetá,-75.058,0.518,farc,Guerrilla
+08004,Atlántico · M004,Atlántico,-74.848,10.398,auc,Paramilitary & successor
+52009,Nariño · M009,Nariño,-77.078,0.849,farc,Guerrilla
+05019,Antioquia · M019,Antioquia,-75.569,6.79,state,State forces
+68007,Santander · M007,Santander,-74.121,6.932,eln,Guerrilla
+70008,Sucre · M008,Sucre,-74.774,9.032,auc,Paramilitary & successor
+25008,Cundinamarca · M008,Cundinamarca,-73.549,4.824,state,State forces
+70009,Sucre · M009,Sucre,-74.893,9.212,auc,Paramilitary & successor
+95001,Guaviare · M001,Guaviare,-71.142,2.375,none,None recorded
+23011,Córdoba · M011,Córdoba,-75.109,8.293,auc,Paramilitary & successor
+99003,Vichada · M003,Vichada,-70.648,3.95,none,None recorded
+25009,Cundinamarca · M009,Cundinamarca,-74.015,5.691,auc,Paramilitary & successor
+18017,Caquetá · M017,Caquetá,-74.183,0.765,farc,Guerrilla
+44002,La Guajira · M002,La Guajira,-72.834,10.588,auc,Paramilitary & successor
+52010,Nariño · M010,Nariño,-77.594,0.629,farc,Guerrilla
+41019,Huila · M019,Huila,-75.578,3.127,state,State forces
+18018,Caquetá · M018,Caquetá,-74.023,2.246,farc,Guerrilla
+13010,Bolívar · M010,Bolívar,-74.562,7.869,eln,Guerrilla
+23012,Córdoba · M012,Córdoba,-76.221,8.163,auc,Paramilitary & successor
+08005,Atlántico · M005,Atlántico,-75.132,10.363,auc,Paramilitary & successor
+50009,Meta · M009,Meta,-73.974,3.514,state,State forces
+18019,Caquetá · M019,Caquetá,-75.252,1.291,farc,Guerrilla
+17012,Caldas · M012,Caldas,-74.665,5.704,auc,Paramilitary & successor
+52011,Nariño · M011,Nariño,-77.161,1.013,dis,Guerrilla
+66005,Risaralda · M005,Risaralda,-75.649,4.928,state,State forces
+41020,Huila · M020,Huila,-75.409,1.473,farc,Guerrilla
+76006,Valle del Cauca · M006,Valle del Cauca,-76.275,3.898,farc,Guerrilla
+95002,Guaviare · M002,Guaviare,-72.128,0.649,farc,Guerrilla
+18020,Caquetá · M020,Caquetá,-73.218,-0.649,farc,Guerrilla
+76007,Valle del Cauca · M007,Valle del Cauca,-76.923,3.414,farc,Guerrilla
+25010,Cundinamarca · M010,Cundinamarca,-73.661,5.189,auc,Paramilitary & successor
+41021,Huila · M021,Huila,-75.562,2.847,state,State forces
+86009,Putumayo · M009,Putumayo,-75.619,1.407,farc,Guerrilla
+70010,Sucre · M010,Sucre,-74.562,9.461,auc,Paramilitary & successor
+23013,Córdoba · M013,Córdoba,-75.881,7.823,auc,Paramilitary & successor
+18021,Caquetá · M021,Caquetá,-75.191,1.172,farc,Guerrilla
+19003,Cauca · M003,Cauca,-76.545,2.155,farc,Guerrilla
+23014,Córdoba · M014,Córdoba,-75.735,8.715,auc,Paramilitary & successor
+52012,Nariño · M012,Nariño,-77.197,1.637,farc,Guerrilla
+05020,Antioquia · M020,Antioquia,-75.186,6.842,auc,Paramilitary & successor
+08006,Atlántico · M006,Atlántico,-75.054,10.155,auc,Paramilitary & successor
+76008,Valle del Cauca · M008,Valle del Cauca,-76.911,4.215,farc,Guerrilla
+13011,Bolívar · M011,Bolívar,-74.12,8.904,auc,Paramilitary & successor
+18022,Caquetá · M022,Caquetá,-73.289,1.195,farc,Guerrilla
+68008,Santander · M008,Santander,-73.761,7.015,eln,Guerrilla
+20008,Cesar · M008,Cesar,-72.885,10.194,auc,Paramilitary & successor
+05021,Antioquia · M021,Antioquia,-75.5,6.649,auc,Paramilitary & successor
+41022,Huila · M022,Huila,-75.295,2.777,farc,Guerrilla
+68009,Santander · M009,Santander,-74.418,6.162,auc,Paramilitary & successor
+25011,Cundinamarca · M011,Cundinamarca,-74.587,4.926,auc,Paramilitary & successor
+47014,Magdalena · M014,Magdalena,-74.485,10.275,auc,Paramilitary & successor
+13012,Bolívar · M012,Bolívar,-74.355,7.789,eln,Guerrilla
+19004,Cauca · M004,Cauca,-76.877,1.852,farc,Guerrilla
+19005,Cauca · M005,Cauca,-76.579,2.033,farc,Guerrilla
+66006,Risaralda · M006,Risaralda,-75.697,5.232,state,State forces
+73012,Tolima · M012,Tolima,-75.427,3.525,farc,Guerrilla
+73013,Tolima · M013,Tolima,-74.766,3.356,farc,Guerrilla
+97003,Vaupés · M003,Vaupés,-70.85,0.889,farc,Guerrilla
+73014,Tolima · M014,Tolima,-74.503,3.361,farc,Guerrilla
+50010,Meta · M010,Meta,-73.804,3.316,state,State forces
+17013,Caldas · M013,Caldas,-74.514,5.785,auc,Paramilitary & successor
+13013,Bolívar · M013,Bolívar,-73.979,8.513,auc,Paramilitary & successor
+05022,Antioquia · M022,Antioquia,-74.555,7.24,eln,Guerrilla
+25012,Cundinamarca · M012,Cundinamarca,-74.34,5.758,auc,Paramilitary & successor
+66007,Risaralda · M007,Risaralda,-76.365,5.193,eln,Guerrilla
+41023,Huila · M023,Huila,-75.725,2.244,farc,Guerrilla
+23015,Córdoba · M015,Córdoba,-77.026,7.838,auc,Paramilitary & successor
+27007,Chocó · M007,Chocó,-76.453,6.605,farc,Guerrilla
+08007,Atlántico · M007,Atlántico,-75.167,10.053,auc,Paramilitary & successor
+13014,Bolívar · M014,Bolívar,-74.758,8.424,auc,Paramilitary & successor
+05023,Antioquia · M023,Antioquia,-75.895,6.772,auc,Paramilitary & successor
+70011,Sucre · M011,Sucre,-75.842,9.909,auc,Paramilitary & successor
+76009,Valle del Cauca · M009,Valle del Cauca,-76.197,3.302,farc,Guerrilla
+52013,Nariño · M013,Nariño,-77.861,2.32,farc,Guerrilla
+23016,Córdoba · M016,Córdoba,-77.05,8.0,cdg,Paramilitary & successor
+05024,Antioquia · M024,Antioquia,-74.864,6.254,auc,Paramilitary & successor
+18023,Caquetá · M023,Caquetá,-74.516,1.087,farc,Guerrilla
+68010,Santander · M010,Santander,-73.692,7.175,eln,Guerrilla
+47015,Magdalena · M015,Magdalena,-73.685,10.681,auc,Paramilitary & successor
+41024,Huila · M024,Huila,-74.376,2.729,auc,Paramilitary & successor
+50011,Meta · M011,Meta,-73.828,2.243,farc,Guerrilla
+23017,Córdoba · M017,Córdoba,-75.643,8.332,auc,Paramilitary & successor
+17014,Caldas · M014,Caldas,-74.951,5.756,auc,Paramilitary & successor
+18024,Caquetá · M024,Caquetá,-73.953,-0.212,farc,Guerrilla
+18025,Caquetá · M025,Caquetá,-74.219,1.555,farc,Guerrilla
+20009,Cesar · M009,Cesar,-73.823,8.94,auc,Paramilitary & successor
+85001,Casanare · M001,Casanare,-71.993,5.08,state,State forces
+73015,Tolima · M015,Tolima,-75.038,4.578,auc,Paramilitary & successor
+76010,Valle del Cauca · M010,Valle del Cauca,-76.237,4.101,farc,Guerrilla
+13015,Bolívar · M015,Bolívar,-74.482,8.251,auc,Paramilitary & successor
+05025,Antioquia · M025,Antioquia,-75.696,7.598,auc,Paramilitary & successor
+23018,Córdoba · M018,Córdoba,-75.652,8.576,auc,Paramilitary & successor
+20010,Cesar · M010,Cesar,-73.456,9.334,auc,Paramilitary & successor
+73016,Tolima · M016,Tolima,-74.885,3.809,farc,Guerrilla
+27008,Chocó · M008,Chocó,-76.974,6.215,eln,Guerrilla
+73017,Tolima · M017,Tolima,-75.025,4.268,farc,Guerrilla
+76011,Valle del Cauca · M011,Valle del Cauca,-75.785,3.745,farc,Guerrilla
+20011,Cesar · M011,Cesar,-73.402,10.001,auc,Paramilitary & successor
+68011,Santander · M011,Santander,-73.503,6.882,eln,Guerrilla
+95003,Guaviare · M003,Guaviare,-71.076,1.721,dis,Guerrilla
+18026,Caquetá · M026,Caquetá,-74.434,1.478,farc,Guerrilla
+25013,Cundinamarca · M013,Cundinamarca,-74.092,4.835,farc,Guerrilla
+05026,Antioquia · M026,Antioquia,-74.552,6.216,auc,Paramilitary & successor
+99004,Vichada · M004,Vichada,-68.915,4.884,none,None recorded
+19006,Cauca · M006,Cauca,-76.716,1.889,farc,Guerrilla
+41025,Huila · M025,Huila,-75.584,2.462,farc,Guerrilla
+18027,Caquetá · M027,Caquetá,-73.405,1.194,farc,Guerrilla
+05027,Antioquia · M027,Antioquia,-74.594,6.754,auc,Paramilitary & successor
+18028,Caquetá · M028,Caquetá,-74.724,1.686,farc,Guerrilla
+15004,Boyacá · M004,Boyacá,-72.713,4.807,state,State forces
+91002,Amazonas · M002,Amazonas,-70.271,-2.045,none,None recorded
+41026,Huila · M026,Huila,-75.167,2.729,farc,Guerrilla
+15005,Boyacá · M005,Boyacá,-73.118,5.317,state,State forces
+73018,Tolima · M018,Tolima,-74.688,3.442,farc,Guerrilla
+70012,Sucre · M012,Sucre,-75.418,8.979,auc,Paramilitary & successor
+97004,Vaupés · M004,Vaupés,-70.796,1.793,none,None recorded
+63006,Quindío · M006,Quindío,-75.275,4.637,farc,Guerrilla
+52014,Nariño · M014,Nariño,-78.077,1.736,dis,Guerrilla
+05028,Antioquia · M028,Antioquia,-75.349,7.522,auc,Paramilitary & successor
+68012,Santander · M012,Santander,-74.512,6.326,auc,Paramilitary & successor
+50012,Meta · M012,Meta,-73.83,2.56,auc,Paramilitary & successor
+66008,Risaralda · M008,Risaralda,-75.983,5.514,state,State forces
+68013,Santander · M013,Santander,-74.449,6.891,eln,Guerrilla
+47016,Magdalena · M016,Magdalena,-73.821,10.971,auc,Paramilitary & successor
+73019,Tolima · M019,Tolima,-75.405,4.183,farc,Guerrilla
+18029,Caquetá · M029,Caquetá,-74.369,0.255,farc,Guerrilla
+66009,Risaralda · M009,Risaralda,-75.942,5.008,farc,Guerrilla
+23019,Córdoba · M019,Córdoba,-76.476,8.977,auc,Paramilitary & successor
+08008,Atlántico · M008,Atlántico,-75.008,10.421,auc,Paramilitary & successor
+99005,Vichada · M005,Vichada,-69.895,3.497,none,None recorded
+95004,Guaviare · M004,Guaviare,-72.112,1.065,farc,Guerrilla
+27009,Chocó · M009,Chocó,-76.432,6.036,eln,Guerrilla
+41027,Huila · M027,Huila,-74.655,2.745,farc,Guerrilla
+25014,Cundinamarca · M014,Cundinamarca,-73.883,5.004,auc,Paramilitary & successor
+18030,Caquetá · M030,Caquetá,-73.535,-0.895,none,None recorded
+23020,Córdoba · M020,Córdoba,-75.956,8.459,auc,Paramilitary & successor
+73020,Tolima · M020,Tolima,-75.078,3.638,farc,Guerrilla
+25015,Cundinamarca · M015,Cundinamarca,-74.201,4.17,state,State forces
+94002,Guainía · M002,Guainía,-67.421,3.413,none,None recorded
+13016,Bolívar · M016,Bolívar,-74.117,8.023,auc,Paramilitary & successor
+70013,Sucre · M013,Sucre,-75.582,9.86,auc,Paramilitary & successor
+20012,Cesar · M012,Cesar,-73.533,9.171,auc,Paramilitary & successor
+23021,Córdoba · M021,Córdoba,-76.173,9.032,auc,Paramilitary & successor
+17015,Caldas · M015,Caldas,-75.592,5.264,state,State forces
+27010,Chocó · M010,Chocó,-77.014,4.948,eln,Guerrilla
+05029,Antioquia · M029,Antioquia,-75.77,6.486,auc,Paramilitary & successor
+41028,Huila · M028,Huila,-75.986,2.68,farc,Guerrilla
+47017,Magdalena · M017,Magdalena,-73.984,10.226,auc,Paramilitary & successor
+52015,Nariño · M015,Nariño,-77.54,1.476,dis,Guerrilla
+95005,Guaviare · M005,Guaviare,-72.827,1.187,farc,Guerrilla
+73021,Tolima · M021,Tolima,-74.807,3.729,auc,Paramilitary & successor
+05030,Antioquia · M030,Antioquia,-75.707,6.881,auc,Paramilitary & successor
+27011,Chocó · M011,Chocó,-76.105,5.712,state,State forces
+13017,Bolívar · M017,Bolívar,-74.964,8.205,auc,Paramilitary & successor
+19007,Cauca · M007,Cauca,-77.345,2.569,dis,Guerrilla
+41029,Huila · M029,Huila,-76.014,2.312,farc,Guerrilla
+68014,Santander · M014,Santander,-74.46,7.009,eln,Guerrilla
+76012,Valle del Cauca · M012,Valle del Cauca,-75.998,3.915,farc,Guerrilla
+47018,Magdalena · M018,Magdalena,-74.141,10.61,auc,Paramilitary & successor
+17016,Caldas · M016,Caldas,-74.549,5.903,auc,Paramilitary & successor
+95006,Guaviare · M006,Guaviare,-73.306,1.758,farc,Guerrilla
+73022,Tolima · M022,Tolima,-75.167,4.439,farc,Guerrilla
+73023,Tolima · M023,Tolima,-74.55,4.061,farc,Guerrilla
+20013,Cesar · M013,Cesar,-73.709,9.907,auc,Paramilitary & successor
+17017,Caldas · M017,Caldas,-75.862,5.952,state,State forces
+05031,Antioquia · M031,Antioquia,-76.221,7.054,state,State forces
+18031,Caquetá · M031,Caquetá,-74.784,1.582,farc,Guerrilla
+41030,Huila · M030,Huila,-76.192,2.546,state,State forces
+05032,Antioquia · M032,Antioquia,-74.821,6.493,auc,Paramilitary & successor
+47019,Magdalena · M019,Magdalena,-74.124,9.703,auc,Paramilitary & successor
+52016,Nariño · M016,Nariño,-76.869,1.337,farc,Guerrilla
+66010,Risaralda · M010,Risaralda,-75.552,4.817,farc,Guerrilla
+05033,Antioquia · M033,Antioquia,-75.924,6.504,state,State forces
+70014,Sucre · M014,Sucre,-76.002,9.321,auc,Paramilitary & successor
+68015,Santander · M015,Santander,-73.904,7.764,eln,Guerrilla
+73024,Tolima · M024,Tolima,-74.33,3.511,auc,Paramilitary & successor
+13018,Bolívar · M018,Bolívar,-73.623,8.598,auc,Paramilitary & successor
+68016,Santander · M016,Santander,-74.345,6.277,auc,Paramilitary & successor
+86010,Putumayo · M010,Putumayo,-75.917,1.191,farc,Guerrilla
+15006,Boyacá · M006,Boyacá,-72.484,5.693,state,State forces
+23022,Córdoba · M022,Córdoba,-76.202,8.911,auc,Paramilitary & successor
+85002,Casanare · M002,Casanare,-71.293,4.921,state,State forces
+73025,Tolima · M025,Tolima,-74.906,3.422,farc,Guerrilla
+68017,Santander · M017,Santander,-72.937,6.908,eln,Guerrilla
+18032,Caquetá · M032,Caquetá,-73.505,0.948,farc,Guerrilla
+47020,Magdalena · M020,Magdalena,-74.326,10.476,auc,Paramilitary & successor
+20014,Cesar · M014,Cesar,-73.1,9.892,auc,Paramilitary & successor
+44003,La Guajira · M003,La Guajira,-72.674,11.17,none,None recorded
+44004,La Guajira · M004,La Guajira,-73.192,10.779,auc,Paramilitary & successor
+20015,Cesar · M015,Cesar,-73.05,8.982,auc,Paramilitary & successor
+05034,Antioquia · M034,Antioquia,-76.317,7.237,farc,Guerrilla
+18033,Caquetá · M033,Caquetá,-74.752,-0.216,farc,Guerrilla
+73026,Tolima · M026,Tolima,-75.281,3.621,farc,Guerrilla
+70015,Sucre · M015,Sucre,-75.958,9.49,auc,Paramilitary & successor
+41031,Huila · M031,Huila,-74.614,2.438,farc,Guerrilla
+52017,Nariño · M017,Nariño,-78.422,2.234,farc,Guerrilla
+05035,Antioquia · M035,Antioquia,-75.147,7.319,auc,Paramilitary & successor
+20016,Cesar · M016,Cesar,-73.908,9.262,auc,Paramilitary & successor
+66011,Risaralda · M011,Risaralda,-76.268,5.451,eln,Guerrilla
+47021,Magdalena · M021,Magdalena,-74.268,9.899,auc,Paramilitary & successor
+70016,Sucre · M016,Sucre,-74.616,9.618,auc,Paramilitary & successor
+05036,Antioquia · M036,Antioquia,-75.24,6.374,state,State forces
+73027,Tolima · M027,Tolima,-75.549,4.005,farc,Guerrilla
+05037,Antioquia · M037,Antioquia,-74.801,7.393,auc,Paramilitary & successor
+54003,Norte de Santander · M003,Norte de Santander,-72.787,7.386,auc,Paramilitary & successor
+13019,Bolívar · M019,Bolívar,-74.795,7.747,auc,Paramilitary & successor
+52018,Nariño · M018,Nariño,-77.247,1.34,farc,Guerrilla
+50013,Meta · M013,Meta,-73.437,3.731,state,State forces
+23023,Córdoba · M023,Córdoba,-76.61,9.066,auc,Paramilitary & successor
+23024,Córdoba · M024,Córdoba,-76.261,8.743,auc,Paramilitary & successor
+54004,Norte de Santander · M004,Norte de Santander,-72.807,8.578,eln,Guerrilla
+13020,Bolívar · M020,Bolívar,-74.236,7.82,eln,Guerrilla
+15007,Boyacá · M007,Boyacá,-73.841,5.538,auc,Paramilitary & successor
+08009,Atlántico · M009,Atlántico,-74.91,10.578,auc,Paramilitary & successor
+05038,Antioquia · M038,Antioquia,-75.183,7.198,auc,Paramilitary & successor
+70017,Sucre · M017,Sucre,-74.908,8.795,auc,Paramilitary & successor
+18034,Caquetá · M034,Caquetá,-74.501,0.667,farc,Guerrilla
+41032,Huila · M032,Huila,-75.594,3.278,farc,Guerrilla
+08010,Atlántico · M010,Atlántico,-74.789,10.795,auc,Paramilitary & successor
+25016,Cundinamarca · M016,Cundinamarca,-74.296,4.435,farc,Guerrilla
+19008,Cauca · M008,Cauca,-76.977,1.799,farc,Guerrilla
+68018,Santander · M018,Santander,-74.468,6.605,auc,Paramilitary & successor
+63007,Quindío · M007,Quindío,-75.947,4.583,farc,Guerrilla
+76013,Valle del Cauca · M013,Valle del Cauca,-76.56,3.666,farc,Guerrilla
+86011,Putumayo · M011,Putumayo,-76.736,1.061,farc,Guerrilla
+52019,Nariño · M019,Nariño,-78.237,1.631,dis,Guerrilla
+19009,Cauca · M009,Cauca,-76.288,1.558,farc,Guerrilla
+47022,Magdalena · M022,Magdalena,-73.385,10.528,auc,Paramilitary & successor
+19010,Cauca · M010,Cauca,-76.918,2.993,farc,Guerrilla
+17018,Caldas · M018,Caldas,-75.331,5.73,state,State forces
+86012,Putumayo · M012,Putumayo,-75.436,1.36,farc,Guerrilla
+05039,Antioquia · M039,Antioquia,-75.878,7.295,auc,Paramilitary & successor
+70018,Sucre · M018,Sucre,-75.257,9.913,auc,Paramilitary & successor
+76014,Valle del Cauca · M014,Valle del Cauca,-76.484,4.154,farc,Guerrilla
+25017,Cundinamarca · M017,Cundinamarca,-73.793,4.442,state,State forces
+23025,Córdoba · M025,Córdoba,-75.223,7.777,auc,Paramilitary & successor
+25018,Cundinamarca · M018,Cundinamarca,-74.4,4.215,farc,Guerrilla
+73028,Tolima · M028,Tolima,-75.514,3.597,farc,Guerrilla
+08011,Atlántico · M011,Atlántico,-74.514,10.693,auc,Paramilitary & successor
+25019,Cundinamarca · M019,Cundinamarca,-74.534,5.44,auc,Paramilitary & successor
+23026,Córdoba · M026,Córdoba,-75.602,7.708,auc,Paramilitary & successor
+19011,Cauca · M011,Cauca,-76.673,1.564,farc,Guerrilla
+27012,Chocó · M012,Chocó,-76.743,6.309,eln,Guerrilla
+20017,Cesar · M017,Cesar,-74.061,9.464,auc,Paramilitary & successor
+52020,Nariño · M020,Nariño,-78.263,2.271,dis,Guerrilla
+18035,Caquetá · M035,Caquetá,-73.516,1.123,farc,Guerrilla
+08012,Atlántico · M012,Atlántico,-74.63,10.966,none,None recorded
+41033,Huila · M033,Huila,-75.033,3.026,farc,Guerrilla
+25020,Cundinamarca · M020,Cundinamarca,-74.217,4.025,auc,Paramilitary & successor
+52021,Nariño · M021,Nariño,-77.739,0.823,none,None recorded
+05040,Antioquia · M040,Antioquia,-75.344,6.853,auc,Paramilitary & successor
+19012,Cauca · M012,Cauca,-77.149,2.221,farc,Guerrilla
+13021,Bolívar · M021,Bolívar,-74.012,8.674,auc,Paramilitary & successor
+23027,Córdoba · M027,Córdoba,-76.905,7.784,state,State forces
+41034,Huila · M034,Huila,-74.944,2.095,state,State forces
+18036,Caquetá · M036,Caquetá,-74.333,-0.116,farc,Guerrilla
+68019,Santander · M019,Santander,-72.517,6.731,eln,Guerrilla
+05041,Antioquia · M041,Antioquia,-75.631,6.255,auc,Paramilitary & successor
+70019,Sucre · M019,Sucre,-75.1,9.715,auc,Paramilitary & successor
+50014,Meta · M014,Meta,-73.352,2.662,auc,Paramilitary & successor
+23028,Córdoba · M028,Córdoba,-75.895,8.859,state,State forces
+47023,Magdalena · M023,Magdalena,-73.951,9.857,auc,Paramilitary & successor
+23029,Córdoba · M029,Córdoba,-76.402,8.015,auc,Paramilitary & successor
+47024,Magdalena · M024,Magdalena,-73.663,10.494,auc,Paramilitary & successor
+25021,Cundinamarca · M021,Cundinamarca,-74.235,4.674,farc,Guerrilla
+17019,Caldas · M019,Caldas,-75.316,5.879,state,State forces
+68020,Santander · M020,Santander,-73.847,6.591,eln,Guerrilla
+23030,Córdoba · M030,Córdoba,-75.563,8.08,auc,Paramilitary & successor
+52022,Nariño · M022,Nariño,-77.348,1.156,farc,Guerrilla
+73029,Tolima · M029,Tolima,-75.734,3.633,farc,Guerrilla
+76015,Valle del Cauca · M015,Valle del Cauca,-76.569,3.172,farc,Guerrilla
+86013,Putumayo · M013,Putumayo,-76.159,0.657,farc,Guerrilla
+41035,Huila · M035,Huila,-74.814,2.525,farc,Guerrilla
+41036,Huila · M036,Huila,-75.367,2.109,state,State forces
+05042,Antioquia · M042,Antioquia,-75.711,7.383,auc,Paramilitary & successor
+54005,Norte de Santander · M005,Norte de Santander,-73.277,8.586,eln,Guerrilla
+05043,Antioquia · M043,Antioquia,-75.713,6.686,auc,Paramilitary & successor
+05044,Antioquia · M044,Antioquia,-75.764,7.146,auc,Paramilitary & successor
+97005,Vaupés · M005,Vaupés,-70.437,0.959,none,None recorded
+86014,Putumayo · M014,Putumayo,-75.635,1.134,farc,Guerrilla
+47025,Magdalena · M025,Magdalena,-74.673,9.807,auc,Paramilitary & successor
+15008,Boyacá · M008,Boyacá,-73.593,5.909,auc,Paramilitary & successor
+73030,Tolima · M030,Tolima,-74.518,3.644,farc,Guerrilla
+19013,Cauca · M013,Cauca,-77.23,2.139,farc,Guerrilla
+91003,Amazonas · M003,Amazonas,-72.259,-0.214,farc,Guerrilla
+50015,Meta · M015,Meta,-73.657,2.883,auc,Paramilitary & successor
+05045,Antioquia · M045,Antioquia,-74.718,7.298,auc,Paramilitary & successor
+70020,Sucre · M020,Sucre,-75.359,9.573,auc,Paramilitary & successor
+19014,Cauca · M014,Cauca,-76.766,1.655,farc,Guerrilla
+47026,Magdalena · M026,Magdalena,-74.244,9.62,auc,Paramilitary & successor
+05046,Antioquia · M046,Antioquia,-74.674,6.402,auc,Paramilitary & successor
+86015,Putumayo · M015,Putumayo,-76.249,1.394,farc,Guerrilla
+13022,Bolívar · M022,Bolívar,-73.79,8.833,auc,Paramilitary & successor
+17020,Caldas · M020,Caldas,-75.217,5.18,auc,Paramilitary & successor
+13023,Bolívar · M023,Bolívar,-74.944,8.474,auc,Paramilitary & successor
+19015,Cauca · M015,Cauca,-77.969,2.74,farc,Guerrilla
+18037,Caquetá · M037,Caquetá,-73.5,-0.579,farc,Guerrilla
+27013,Chocó · M013,Chocó,-76.874,5.893,eln,Guerrilla
+23031,Córdoba · M031,Córdoba,-76.131,8.083,auc,Paramilitary & successor
+25022,Cundinamarca · M022,Cundinamarca,-74.486,4.681,auc,Paramilitary & successor
+47027,Magdalena · M027,Magdalena,-74.19,10.359,auc,Paramilitary & successor
+68021,Santander · M021,Santander,-74.104,6.108,auc,Paramilitary & successor
+41037,Huila · M037,Huila,-75.8,2.859,farc,Guerrilla
+18038,Caquetá · M038,Caquetá,-75.028,0.387,farc,Guerrilla
+97006,Vaupés · M006,Vaupés,-69.829,-0.688,none,None recorded
+19016,Cauca · M016,Cauca,-76.936,2.114,farc,Guerrilla
+15009,Boyacá · M009,Boyacá,-73.106,5.916,eln,Guerrilla
+13024,Bolívar · M024,Bolívar,-73.97,8.839,auc,Paramilitary & successor
+68022,Santander · M022,Santander,-74.293,6.597,auc,Paramilitary & successor
+68023,Santander · M023,Santander,-73.396,6.966,eln,Guerrilla
+05047,Antioquia · M047,Antioquia,-75.186,6.714,auc,Paramilitary & successor
+25023,Cundinamarca · M023,Cundinamarca,-74.178,5.883,auc,Paramilitary & successor
+20018,Cesar · M018,Cesar,-73.787,9.813,auc,Paramilitary & successor
+41038,Huila · M038,Huila,-75.72,1.777,farc,Guerrilla
+20019,Cesar · M019,Cesar,-73.48,9.665,auc,Paramilitary & successor
+23032,Córdoba · M032,Córdoba,-75.687,8.815,auc,Paramilitary & successor
+73031,Tolima · M031,Tolima,-74.704,4.161,farc,Guerrilla
+68024,Santander · M024,Santander,-73.85,7.403,eln,Guerrilla
+25024,Cundinamarca · M024,Cundinamarca,-74.371,5.071,farc,Guerrilla
+41039,Huila · M039,Huila,-74.666,2.899,farc,Guerrilla
+41040,Huila · M040,Huila,-74.852,2.02,farc,Guerrilla
+70021,Sucre · M021,Sucre,-75.088,8.616,state,State forces
+25025,Cundinamarca · M025,Cundinamarca,-73.642,4.03,state,State forces
+44005,La Guajira · M005,La Guajira,-73.557,10.982,none,None recorded
+20020,Cesar · M020,Cesar,-73.055,9.778,auc,Paramilitary & successor
+52023,Nariño · M023,Nariño,-77.101,1.192,farc,Guerrilla
+23033,Córdoba · M033,Córdoba,-76.335,9.067,auc,Paramilitary & successor
+81002,Arauca · M002,Arauca,-71.857,6.369,eln,Guerrilla
+54006,Norte de Santander · M006,Norte de Santander,-73.515,8.113,auc,Paramilitary & successor
+47028,Magdalena · M028,Magdalena,-73.806,10.546,auc,Paramilitary & successor
+18039,Caquetá · M039,Caquetá,-73.838,1.941,farc,Guerrilla
+27014,Chocó · M014,Chocó,-76.161,6.094,state,State forces
+41041,Huila · M041,Huila,-74.828,2.883,farc,Guerrilla
+41042,Huila · M042,Huila,-75.314,2.967,state,State forces
+68025,Santander · M025,Santander,-73.838,7.587,eln,Guerrilla
+97007,Vaupés · M007,Vaupés,-70.495,1.554,none,None recorded
+76016,Valle del Cauca · M016,Valle del Cauca,-76.377,3.13,farc,Guerrilla
+13025,Bolívar · M025,Bolívar,-74.466,7.591,eln,Guerrilla
+23034,Córdoba · M034,Córdoba,-75.922,8.592,auc,Paramilitary & successor
+13026,Bolívar · M026,Bolívar,-74.085,9.092,auc,Paramilitary & successor
+86016,Putumayo · M016,Putumayo,-75.167,0.764,farc,Guerrilla
+20021,Cesar · M021,Cesar,-73.837,9.354,auc,Paramilitary & successor
+23035,Córdoba · M035,Córdoba,-75.253,7.98,auc,Paramilitary & successor
+18040,Caquetá · M040,Caquetá,-75.009,1.451,farc,Guerrilla
+13027,Bolívar · M027,Bolívar,-74.615,7.656,auc,Paramilitary & successor
+18041,Caquetá · M041,Caquetá,-73.296,-0.732,farc,Guerrilla
+18042,Caquetá · M042,Caquetá,-74.947,1.576,farc,Guerrilla
+76017,Valle del Cauca · M017,Valle del Cauca,-76.353,3.427,farc,Guerrilla
+08013,Atlántico · M013,Atlántico,-74.193,11.164,auc,Paramilitary & successor
+85003,Casanare · M003,Casanare,-70.989,5.588,eln,Guerrilla
+54007,Norte de Santander · M007,Norte de Santander,-72.52,8.158,eln,Guerrilla
+13028,Bolívar · M028,Bolívar,-74.747,8.92,auc,Paramilitary & successor
+25026,Cundinamarca · M026,Cundinamarca,-74.156,5.663,auc,Paramilitary & successor
+76018,Valle del Cauca · M018,Valle del Cauca,-76.045,3.676,farc,Guerrilla
+68026,Santander · M026,Santander,-74.034,6.01,auc,Paramilitary & successor
+20022,Cesar · M022,Cesar,-73.061,9.35,auc,Paramilitary & successor
+08014,Atlántico · M014,Atlántico,-75.294,10.098,auc,Paramilitary & successor
+13029,Bolívar · M029,Bolívar,-74.222,9.143,auc,Paramilitary & successor
+05048,Antioquia · M048,Antioquia,-75.09,6.407,auc,Paramilitary & successor
+18043,Caquetá · M043,Caquetá,-73.514,1.769,farc,Guerrilla
+41043,Huila · M043,Huila,-75.105,1.643,farc,Guerrilla
+23036,Córdoba · M036,Córdoba,-75.952,8.153,auc,Paramilitary & successor
+18044,Caquetá · M044,Caquetá,-75.0,1.179,farc,Guerrilla
+91004,Amazonas · M004,Amazonas,-72.099,-0.405,farc,Guerrilla
+50016,Meta · M016,Meta,-73.811,3.447,state,State forces
+08015,Atlántico · M015,Atlántico,-75.363,10.406,none,None recorded
+20023,Cesar · M023,Cesar,-73.761,9.628,auc,Paramilitary & successor
+66012,Risaralda · M012,Risaralda,-76.559,4.82,eln,Guerrilla
+19017,Cauca · M017,Cauca,-76.329,2.11,farc,Guerrilla
+73032,Tolima · M032,Tolima,-74.801,4.372,farc,Guerrilla
+27015,Chocó · M015,Chocó,-76.387,5.555,eln,Guerrilla
+52024,Nariño · M024,Nariño,-77.666,1.186,dis,Guerrilla
+23037,Córdoba · M037,Córdoba,-76.196,8.312,auc,Paramilitary & successor
+25027,Cundinamarca · M027,Cundinamarca,-74.508,4.245,farc,Guerrilla
+05049,Antioquia · M049,Antioquia,-76.388,7.363,auc,Paramilitary & successor
+18045,Caquetá · M045,Caquetá,-73.991,1.506,farc,Guerrilla
+95007,Guaviare · M007,Guaviare,-72.727,1.673,farc,Guerrilla
+25028,Cundinamarca · M028,Cundinamarca,-74.293,4.28,farc,Guerrilla
+50017,Meta · M017,Meta,-73.133,2.736,auc,Paramilitary & successor
+17021,Caldas · M021,Caldas,-74.515,6.042,auc,Paramilitary & successor
+18046,Caquetá · M046,Caquetá,-74.984,0.956,farc,Guerrilla
+05050,Antioquia · M050,Antioquia,-74.834,7.167,auc,Paramilitary & successor
+05051,Antioquia · M051,Antioquia,-75.938,7.485,auc,Paramilitary & successor
+13030,Bolívar · M030,Bolívar,-74.836,8.279,auc,Paramilitary & successor
+63008,Quindío · M008,Quindío,-76.225,4.543,farc,Guerrilla
+63009,Quindío · M009,Quindío,-75.291,4.416,farc,Guerrilla
+95008,Guaviare · M008,Guaviare,-72.467,0.952,farc,Guerrilla
+41044,Huila · M044,Huila,-75.267,2.309,state,State forces
+73033,Tolima · M033,Tolima,-74.232,3.341,auc,Paramilitary & successor
+27016,Chocó · M016,Chocó,-76.002,6.18,state,State forces
+25029,Cundinamarca · M029,Cundinamarca,-74.89,4.686,farc,Guerrilla
+13031,Bolívar · M031,Bolívar,-74.255,9.386,auc,Paramilitary & successor
+27017,Chocó · M017,Chocó,-76.551,5.947,eln,Guerrilla
+18047,Caquetá · M047,Caquetá,-73.365,1.041,farc,Guerrilla
+25030,Cundinamarca · M030,Cundinamarca,-73.889,4.11,state,State forces
+41045,Huila · M045,Huila,-75.615,1.901,state,State forces
+86017,Putumayo · M017,Putumayo,-76.985,0.758,dis,Guerrilla
+18048,Caquetá · M048,Caquetá,-73.392,1.605,farc,Guerrilla
+13032,Bolívar · M032,Bolívar,-74.261,8.527,auc,Paramilitary & successor
+70022,Sucre · M022,Sucre,-75.166,8.473,auc,Paramilitary & successor
+73034,Tolima · M034,Tolima,-74.419,3.436,state,State forces
+66013,Risaralda · M013,Risaralda,-76.399,4.92,eln,Guerrilla
+76019,Valle del Cauca · M019,Valle del Cauca,-76.325,3.734,farc,Guerrilla
+91005,Amazonas · M005,Amazonas,-72.513,0.028,farc,Guerrilla
+50018,Meta · M018,Meta,-73.915,2.94,auc,Paramilitary & successor
+05052,Antioquia · M052,Antioquia,-74.643,7.545,eln,Guerrilla
+17022,Caldas · M022,Caldas,-74.658,6.156,auc,Paramilitary & successor
+41046,Huila · M046,Huila,-74.477,2.859,farc,Guerrilla
+05053,Antioquia · M053,Antioquia,-74.821,7.046,auc,Paramilitary & successor
+25031,Cundinamarca · M031,Cundinamarca,-73.698,4.38,farc,Guerrilla
+05054,Antioquia · M054,Antioquia,-75.648,7.274,auc,Paramilitary & successor
+08016,Atlántico · M016,Atlántico,-74.787,10.365,auc,Paramilitary & successor
+17023,Caldas · M023,Caldas,-75.252,6.043,auc,Paramilitary & successor
+63010,Quindío · M010,Quindío,-75.513,4.654,farc,Guerrilla
+97008,Vaupés · M008,Vaupés,-70.652,0.243,none,None recorded
+94003,Guainía · M003,Guainía,-68.455,2.173,none,None recorded
+73035,Tolima · M035,Tolima,-75.488,3.793,farc,Guerrilla
+63011,Quindío · M011,Quindío,-75.504,4.359,farc,Guerrilla
+44006,La Guajira · M006,La Guajira,-72.856,10.378,auc,Paramilitary & successor
+70023,Sucre · M023,Sucre,-75.545,9.547,auc,Paramilitary & successor
+05055,Antioquia · M055,Antioquia,-74.969,7.529,auc,Paramilitary & successor
+27018,Chocó · M018,Chocó,-76.688,5.647,eln,Guerrilla
+18049,Caquetá · M049,Caquetá,-74.449,1.735,farc,Guerrilla
+86018,Putumayo · M018,Putumayo,-75.774,0.812,farc,Guerrilla
+13033,Bolívar · M033,Bolívar,-73.709,8.694,auc,Paramilitary & successor
+23038,Córdoba · M038,Córdoba,-75.556,8.78,auc,Paramilitary & successor
+68027,Santander · M027,Santander,-73.665,6.658,eln,Guerrilla
+18050,Caquetá · M050,Caquetá,-74.465,1.368,farc,Guerrilla
+50019,Meta · M019,Meta,-73.765,2.397,farc,Guerrilla
+52025,Nariño · M025,Nariño,-77.448,2.016,dis,Guerrilla
+17024,Caldas · M024,Caldas,-74.756,5.191,auc,Paramilitary & successor
+17025,Caldas · M025,Caldas,-75.48,5.244,state,State forces
+05056,Antioquia · M056,Antioquia,-75.395,6.229,auc,Paramilitary & successor
+23039,Córdoba · M039,Córdoba,-76.065,8.902,auc,Paramilitary & successor
+47029,Magdalena · M029,Magdalena,-74.432,9.583,auc,Paramilitary & successor
+41047,Huila · M047,Huila,-75.287,1.552,farc,Guerrilla
+63012,Quindío · M012,Quindío,-75.956,4.088,farc,Guerrilla
+44007,La Guajira · M007,La Guajira,-72.858,10.614,auc,Paramilitary & successor
+20024,Cesar · M024,Cesar,-73.723,9.11,auc,Paramilitary & successor
+23040,Córdoba · M040,Córdoba,-76.809,7.855,auc,Paramilitary & successor
+23041,Córdoba · M041,Córdoba,-76.207,9.162,state,State forces
+19018,Cauca · M018,Cauca,-76.303,2.275,farc,Guerrilla
+13034,Bolívar · M034,Bolívar,-73.801,8.101,eln,Guerrilla
+76020,Valle del Cauca · M020,Valle del Cauca,-76.12,3.195,farc,Guerrilla
+68028,Santander · M028,Santander,-74.113,7.199,eln,Guerrilla
+17026,Caldas · M026,Caldas,-74.861,5.845,auc,Paramilitary & successor
+23042,Córdoba · M042,Córdoba,-76.747,8.687,auc,Paramilitary & successor
+50020,Meta · M020,Meta,-73.965,2.538,auc,Paramilitary & successor
+91006,Amazonas · M006,Amazonas,-72.554,-2.125,none,None recorded
+94004,Guainía · M004,Guainía,-67.881,2.843,none,None recorded
+41048,Huila · M048,Huila,-74.6,2.212,farc,Guerrilla
+50021,Meta · M021,Meta,-74.146,2.561,farc,Guerrilla
+19019,Cauca · M019,Cauca,-77.082,2.097,dis,Guerrilla
+85004,Casanare · M004,Casanare,-72.447,5.143,state,State forces
+73036,Tolima · M036,Tolima,-74.843,4.017,state,State forces
+86019,Putumayo · M019,Putumayo,-75.261,0.895,farc,Guerrilla
+23043,Córdoba · M043,Córdoba,-77.063,8.574,auc,Paramilitary & successor
+20025,Cesar · M025,Cesar,-73.354,9.056,auc,Paramilitary & successor
+86020,Putumayo · M020,Putumayo,-75.496,0.102,farc,Guerrilla
+73037,Tolima · M037,Tolima,-75.287,3.948,farc,Guerrilla
+23044,Córdoba · M044,Córdoba,-75.247,8.105,auc,Paramilitary & successor
+23045,Córdoba · M045,Córdoba,-75.066,7.768,auc,Paramilitary & successor
+13035,Bolívar · M035,Bolívar,-74.363,8.759,auc,Paramilitary & successor
+20026,Cesar · M026,Cesar,-73.515,9.543,auc,Paramilitary & successor
+70024,Sucre · M024,Sucre,-74.845,9.344,auc,Paramilitary & successor
+94005,Guainía · M005,Guainía,-67.156,1.585,none,None recorded
+25032,Cundinamarca · M032,Cundinamarca,-74.047,5.044,state,State forces
+17027,Caldas · M027,Caldas,-75.19,5.917,auc,Paramilitary & successor
+68029,Santander · M029,Santander,-74.309,6.913,auc,Paramilitary & successor
+73038,Tolima · M038,Tolima,-74.499,3.261,farc,Guerrilla
+66014,Risaralda · M014,Risaralda,-76.328,5.157,eln,Guerrilla
+05057,Antioquia · M057,Antioquia,-74.993,7.389,auc,Paramilitary & successor
+05058,Antioquia · M058,Antioquia,-75.425,6.344,auc,Paramilitary & successor
+70025,Sucre · M025,Sucre,-75.265,9.289,auc,Paramilitary & successor
+13036,Bolívar · M036,Bolívar,-73.988,8.006,eln,Guerrilla
+18051,Caquetá · M051,Caquetá,-74.158,1.27,farc,Guerrilla
+44008,La Guajira · M008,La Guajira,-72.774,10.882,auc,Paramilitary & successor
+05059,Antioquia · M059,Antioquia,-75.603,6.999,auc,Paramilitary & successor
+52026,Nariño · M026,Nariño,-77.69,1.716,farc,Guerrilla
+27019,Chocó · M019,Chocó,-77.087,7.385,farc,Guerrilla
+73039,Tolima · M039,Tolima,-75.386,3.477,farc,Guerrilla
+25033,Cundinamarca · M033,Cundinamarca,-74.274,5.561,auc,Paramilitary & successor
+17028,Caldas · M028,Caldas,-75.144,5.335,auc,Paramilitary & successor
+94006,Guainía · M006,Guainía,-69.46,2.842,none,None recorded
+19020,Cauca · M020,Cauca,-76.959,3.2,farc,Guerrilla
+73040,Tolima · M040,Tolima,-74.81,4.207,state,State forces
+99006,Vichada · M006,Vichada,-67.77,5.543,none,None recorded
+68030,Santander · M030,Santander,-74.411,7.448,eln,Guerrilla
+54008,Norte de Santander · M008,Norte de Santander,-73.665,8.02,eln,Guerrilla
+17029,Caldas · M029,Caldas,-74.751,5.757,auc,Paramilitary & successor
+50022,Meta · M022,Meta,-73.284,3.873,state,State forces
+86021,Putumayo · M021,Putumayo,-75.402,0.989,farc,Guerrilla
+70026,Sucre · M026,Sucre,-74.567,9.393,auc,Paramilitary & successor
+05060,Antioquia · M060,Antioquia,-76.182,7.418,auc,Paramilitary & successor
+13037,Bolívar · M037,Bolívar,-74.442,8.264,auc,Paramilitary & successor
+17030,Caldas · M030,Caldas,-75.274,5.438,auc,Paramilitary & successor
+13038,Bolívar · M038,Bolívar,-74.68,8.266,auc,Paramilitary & successor
+66015,Risaralda · M015,Risaralda,-75.875,5.227,state,State forces
+15010,Boyacá · M010,Boyacá,-73.654,5.454,state,State forces
+66016,Risaralda · M016,Risaralda,-75.791,4.913,state,State forces
+20027,Cesar · M027,Cesar,-73.21,8.953,eln,Guerrilla
+08017,Atlántico · M017,Atlántico,-75.121,10.326,auc,Paramilitary & successor
+73041,Tolima · M041,Tolima,-75.131,3.244,farc,Guerrilla
+68031,Santander · M031,Santander,-74.472,7.297,eln,Guerrilla
+23046,Córdoba · M046,Córdoba,-76.325,7.909,auc,Paramilitary & successor
+70027,Sucre · M027,Sucre,-74.969,9.757,auc,Paramilitary & successor
+13039,Bolívar · M039,Bolívar,-74.404,9.156,auc,Paramilitary & successor
+23047,Córdoba · M047,Córdoba,-75.63,8.378,auc,Paramilitary & successor
+68032,Santander · M032,Santander,-73.953,6.491,eln,Guerrilla
+86022,Putumayo · M022,Putumayo,-75.388,0.125,farc,Guerrilla
+95009,Guaviare · M009,Guaviare,-73.052,1.099,farc,Guerrilla
+05061,Antioquia · M061,Antioquia,-75.23,6.579,auc,Paramilitary & successor
+81003,Arauca · M003,Arauca,-71.106,6.924,eln,Guerrilla
+18052,Caquetá · M052,Caquetá,-74.78,1.156,farc,Guerrilla
+19021,Cauca · M021,Cauca,-76.997,2.506,farc,Guerrilla
+52027,Nariño · M027,Nariño,-77.561,1.65,dis,Guerrilla
+97009,Vaupés · M009,Vaupés,-69.861,-0.532,none,None recorded
+18053,Caquetá · M053,Caquetá,-72.935,0.243,farc,Guerrilla
+08018,Atlántico · M018,Atlántico,-74.998,10.274,auc,Paramilitary & successor
+41049,Huila · M049,Huila,-75.382,2.53,state,State forces
+73042,Tolima · M042,Tolima,-75.752,3.773,farc,Guerrilla
+18054,Caquetá · M054,Caquetá,-73.961,-0.073,farc,Guerrilla
+95010,Guaviare · M010,Guaviare,-70.753,2.29,farc,Guerrilla
+54009,Norte de Santander · M009,Norte de Santander,-72.797,8.777,eln,Guerrilla
+25034,Cundinamarca · M034,Cundinamarca,-73.52,4.877,state,State forces
+52028,Nariño · M028,Nariño,-78.137,1.774,dis,Guerrilla
+18055,Caquetá · M055,Caquetá,-73.976,1.158,farc,Guerrilla
+08019,Atlántico · M019,Atlántico,-75.416,10.21,auc,Paramilitary & successor
+41050,Huila · M050,Huila,-75.386,2.235,farc,Guerrilla
+25035,Cundinamarca · M035,Cundinamarca,-73.333,4.371,state,State forces
+05062,Antioquia · M062,Antioquia,-75.3,7.16,auc,Paramilitary & successor
+86023,Putumayo · M023,Putumayo,-75.608,1.341,farc,Guerrilla
+99007,Vichada · M007,Vichada,-69.748,4.596,none,None recorded
+05063,Antioquia · M063,Antioquia,-75.054,6.147,state,State forces
+18056,Caquetá · M056,Caquetá,-73.329,-0.555,farc,Guerrilla
+20028,Cesar · M028,Cesar,-73.174,9.108,auc,Paramilitary & successor
+68033,Santander · M033,Santander,-74.216,7.114,auc,Paramilitary & successor
+76021,Valle del Cauca · M021,Valle del Cauca,-76.968,4.008,cdg,Paramilitary & successor
+70028,Sucre · M028,Sucre,-75.274,9.111,auc,Paramilitary & successor
+41051,Huila · M051,Huila,-75.059,1.828,farc,Guerrilla
+15011,Boyacá · M011,Boyacá,-73.972,5.718,auc,Paramilitary & successor
+68034,Santander · M034,Santander,-73.29,6.659,eln,Guerrilla
+70029,Sucre · M029,Sucre,-75.808,9.23,auc,Paramilitary & successor
+08020,Atlántico · M020,Atlántico,-74.836,10.481,auc,Paramilitary & successor
+63013,Quindío · M013,Quindío,-75.457,4.508,farc,Guerrilla
+18057,Caquetá · M057,Caquetá,-73.658,0.643,farc,Guerrilla
+76022,Valle del Cauca · M022,Valle del Cauca,-76.224,4.157,farc,Guerrilla
+20029,Cesar · M029,Cesar,-73.62,10.001,auc,Paramilitary & successor
+47030,Magdalena · M030,Magdalena,-73.96,10.417,auc,Paramilitary & successor
+25036,Cundinamarca · M036,Cundinamarca,-73.534,4.763,state,State forces
+66017,Risaralda · M017,Risaralda,-76.619,4.632,eln,Guerrilla
+47031,Magdalena · M031,Magdalena,-74.634,10.122,auc,Paramilitary & successor
+52029,Nariño · M029,Nariño,-77.253,1.581,farc,Guerrilla
+63014,Quindío · M014,Quindío,-75.72,4.622,farc,Guerrilla
+99008,Vichada · M008,Vichada,-69.056,5.512,none,None recorded
+73043,Tolima · M043,Tolima,-75.072,3.484,farc,Guerrilla
+86024,Putumayo · M024,Putumayo,-76.283,1.186,farc,Guerrilla
+18058,Caquetá · M058,Caquetá,-73.898,-0.599,farc,Guerrilla
+27020,Chocó · M020,Chocó,-76.084,5.786,state,State forces
+66018,Risaralda · M018,Risaralda,-75.803,5.102,state,State forces
+13040,Bolívar · M040,Bolívar,-74.943,8.113,auc,Paramilitary & successor
+23048,Córdoba · M048,Córdoba,-75.837,8.461,auc,Paramilitary & successor
+50023,Meta · M023,Meta,-73.258,3.748,auc,Paramilitary & successor
+18059,Caquetá · M059,Caquetá,-73.466,0.46,farc,Guerrilla
+17031,Caldas · M031,Caldas,-75.546,5.539,state,State forces
+20030,Cesar · M030,Cesar,-73.069,10.025,auc,Paramilitary & successor
+44009,La Guajira · M009,La Guajira,-72.954,10.692,auc,Paramilitary & successor
+41052,Huila · M052,Huila,-74.808,2.655,farc,Guerrilla
+23049,Córdoba · M049,Córdoba,-76.533,9.153,auc,Paramilitary & successor
+41053,Huila · M053,Huila,-75.776,3.07,farc,Guerrilla
+68035,Santander · M035,Santander,-73.168,6.494,eln,Guerrilla
+99009,Vichada · M009,Vichada,-67.742,4.707,none,None recorded
+13041,Bolívar · M041,Bolívar,-74.433,9.002,auc,Paramilitary & successor
+27021,Chocó · M021,Chocó,-76.525,6.26,auc,Paramilitary & successor
+27022,Chocó · M022,Chocó,-77.558,6.946,auc,Paramilitary & successor
+73044,Tolima · M044,Tolima,-74.894,3.677,farc,Guerrilla
+25037,Cundinamarca · M037,Cundinamarca,-73.876,3.87,state,State forces
+23050,Córdoba · M050,Córdoba,-76.113,9.029,auc,Paramilitary & successor
+70030,Sucre · M030,Sucre,-75.273,8.891,auc,Paramilitary & successor
+18060,Caquetá · M060,Caquetá,-74.197,1.153,farc,Guerrilla
+19022,Cauca · M022,Cauca,-76.33,2.599,farc,Guerrilla
+41054,Huila · M054,Huila,-75.272,2.738,state,State forces
+54010,Norte de Santander · M010,Norte de Santander,-73.119,7.983,auc,Paramilitary & successor
+05064,Antioquia · M064,Antioquia,-75.119,7.01,auc,Paramilitary & successor
+91007,Amazonas · M007,Amazonas,-70.719,-0.741,none,None recorded
+23051,Córdoba · M051,Córdoba,-76.733,8.974,auc,Paramilitary & successor
+70031,Sucre · M031,Sucre,-74.812,9.602,auc,Paramilitary & successor
+23052,Córdoba · M052,Córdoba,-75.702,8.605,auc,Paramilitary & successor
+17032,Caldas · M032,Caldas,-75.081,4.987,farc,Guerrilla
+41055,Huila · M055,Huila,-75.569,2.784,farc,Guerrilla
+41056,Huila · M056,Huila,-75.555,2.482,state,State forces
+41057,Huila · M057,Huila,-75.778,2.127,state,State forces
+73045,Tolima · M045,Tolima,-74.568,3.919,auc,Paramilitary & successor
+25038,Cundinamarca · M038,Cundinamarca,-73.908,3.703,auc,Paramilitary & successor
+81004,Arauca · M004,Arauca,-70.685,6.836,eln,Guerrilla
+23053,Córdoba · M053,Córdoba,-76.021,8.32,auc,Paramilitary & successor
+97010,Vaupés · M010,Vaupés,-71.931,0.135,none,None recorded
+73046,Tolima · M046,Tolima,-75.027,3.198,farc,Guerrilla
+68036,Santander · M036,Santander,-74.447,7.095,auc,Paramilitary & successor
+19023,Cauca · M023,Cauca,-76.363,2.461,farc,Guerrilla
+18061,Caquetá · M061,Caquetá,-73.931,2.168,auc,Paramilitary & successor
+18062,Caquetá · M062,Caquetá,-74.586,-0.319,farc,Guerrilla
+18063,Caquetá · M063,Caquetá,-74.888,1.452,farc,Guerrilla
+25039,Cundinamarca · M039,Cundinamarca,-74.653,4.856,farc,Guerrilla
+68037,Santander · M037,Santander,-74.061,6.57,auc,Paramilitary & successor
+19024,Cauca · M024,Cauca,-76.688,2.349,farc,Guerrilla
+76023,Valle del Cauca · M023,Valle del Cauca,-76.292,3.94,farc,Guerrilla
+13042,Bolívar · M042,Bolívar,-74.298,9.232,auc,Paramilitary & successor
+25040,Cundinamarca · M040,Cundinamarca,-74.035,5.543,auc,Paramilitary & successor
+18064,Caquetá · M064,Caquetá,-74.46,1.544,farc,Guerrilla
+17033,Caldas · M033,Caldas,-75.493,5.98,state,State forces
+18065,Caquetá · M065,Caquetá,-74.928,1.709,farc,Guerrilla
+52030,Nariño · M030,Nariño,-77.484,1.795,farc,Guerrilla
+86025,Putumayo · M025,Putumayo,-76.059,1.101,farc,Guerrilla
+41058,Huila · M058,Huila,-75.708,2.24,farc,Guerrilla
+05065,Antioquia · M065,Antioquia,-74.601,7.233,auc,Paramilitary & successor
+08021,Atlántico · M021,Atlántico,-74.967,10.114,auc,Paramilitary & successor
+23054,Córdoba · M054,Córdoba,-76.913,8.661,auc,Paramilitary & successor
+13043,Bolívar · M043,Bolívar,-74.251,8.689,auc,Paramilitary & successor
+70032,Sucre · M032,Sucre,-74.614,9.576,auc,Paramilitary & successor
+05066,Antioquia · M066,Antioquia,-76.096,7.296,auc,Paramilitary & successor
+18066,Caquetá · M066,Caquetá,-74.78,1.013,farc,Guerrilla
+63015,Quindío · M015,Quindío,-75.648,4.74,state,State forces
+08022,Atlántico · M022,Atlántico,-74.746,10.606,auc,Paramilitary & successor
+52031,Nariño · M031,Nariño,-77.317,1.739,dis,Guerrilla
+73047,Tolima · M047,Tolima,-75.149,3.355,farc,Guerrilla
+23055,Córdoba · M055,Córdoba,-75.518,7.891,state,State forces
+25041,Cundinamarca · M041,Cundinamarca,-73.434,4.593,state,State forces
+70033,Sucre · M033,Sucre,-75.432,8.938,auc,Paramilitary & successor
+73048,Tolima · M048,Tolima,-75.331,4.133,farc,Guerrilla
+86026,Putumayo · M026,Putumayo,-75.92,1.344,farc,Guerrilla
+63016,Quindío · M016,Quindío,-75.622,4.291,farc,Guerrilla
+52032,Nariño · M032,Nariño,-78.023,1.167,dis,Guerrilla
+68038,Santander · M038,Santander,-74.398,6.777,auc,Paramilitary & successor
+66019,Risaralda · M019,Risaralda,-75.94,5.362,eln,Guerrilla
+27023,Chocó · M023,Chocó,-76.544,5.744,eln,Guerrilla
+17034,Caldas · M034,Caldas,-74.985,5.499,auc,Paramilitary & successor
+70034,Sucre · M034,Sucre,-76.06,9.617,auc,Paramilitary & successor
+25042,Cundinamarca · M042,Cundinamarca,-74.554,4.355,farc,Guerrilla
+18067,Caquetá · M067,Caquetá,-73.626,1.962,farc,Guerrilla
+19025,Cauca · M025,Cauca,-76.938,2.849,farc,Guerrilla
+18068,Caquetá · M068,Caquetá,-73.664,0.465,farc,Guerrilla
+47032,Magdalena · M032,Magdalena,-74.168,10.093,auc,Paramilitary & successor
+41059,Huila · M059,Huila,-75.631,3.065,farc,Guerrilla
+66020,Risaralda · M020,Risaralda,-76.068,5.128,farc,Guerrilla
+23056,Córdoba · M056,Córdoba,-76.492,8.285,state,State forces
+17035,Caldas · M035,Caldas,-75.863,5.978,state,State forces
+86027,Putumayo · M027,Putumayo,-75.325,0.791,farc,Guerrilla
+13044,Bolívar · M044,Bolívar,-74.655,8.377,auc,Paramilitary & successor
+91008,Amazonas · M008,Amazonas,-72.788,-0.775,none,None recorded
+41060,Huila · M060,Huila,-76.057,1.749,farc,Guerrilla
+44010,La Guajira · M010,La Guajira,-73.349,11.128,auc,Paramilitary & successor
+91009,Amazonas · M009,Amazonas,-72.18,-0.902,none,None recorded
+23057,Córdoba · M057,Córdoba,-76.394,8.5,auc,Paramilitary & successor
+05067,Antioquia · M067,Antioquia,-74.791,6.256,auc,Paramilitary & successor
+18069,Caquetá · M069,Caquetá,-75.177,1.222,farc,Guerrilla
+13045,Bolívar · M045,Bolívar,-74.018,8.493,auc,Paramilitary & successor
+52033,Nariño · M033,Nariño,-78.348,1.448,dis,Guerrilla
+17036,Caldas · M036,Caldas,-75.144,4.881,farc,Guerrilla
+17037,Caldas · M037,Caldas,-75.098,5.737,auc,Paramilitary & successor
+08023,Atlántico · M023,Atlántico,-74.811,10.803,auc,Paramilitary & successor
+86028,Putumayo · M028,Putumayo,-75.479,1.224,farc,Guerrilla
+41061,Huila · M061,Huila,-74.477,2.519,farc,Guerrilla
+52034,Nariño · M034,Nariño,-78.028,1.491,dis,Guerrilla
+15012,Boyacá · M012,Boyacá,-73.436,5.545,auc,Paramilitary & successor
+41062,Huila · M062,Huila,-76.023,2.065,farc,Guerrilla
+25043,Cundinamarca · M043,Cundinamarca,-73.994,4.361,state,State forces
+68039,Santander · M039,Santander,-74.181,7.449,eln,Guerrilla
+18070,Caquetá · M070,Caquetá,-74.167,-0.431,farc,Guerrilla
+68040,Santander · M040,Santander,-73.506,7.459,eln,Guerrilla
+63017,Quindío · M017,Quindío,-75.727,3.975,farc,Guerrilla
+66021,Risaralda · M021,Risaralda,-75.891,4.75,farc,Guerrilla
+81005,Arauca · M005,Arauca,-69.702,6.232,none,None recorded
+23058,Córdoba · M058,Córdoba,-75.727,8.925,auc,Paramilitary & successor
+23059,Córdoba · M059,Córdoba,-76.928,8.407,cdg,Paramilitary & successor
+19026,Cauca · M026,Cauca,-76.607,1.905,farc,Guerrilla
+05068,Antioquia · M068,Antioquia,-75.938,6.493,state,State forces
+41063,Huila · M063,Huila,-75.706,3.238,state,State forces
+76024,Valle del Cauca · M024,Valle del Cauca,-76.034,4.004,farc,Guerrilla
+41064,Huila · M064,Huila,-75.324,1.795,farc,Guerrilla
+23060,Córdoba · M060,Córdoba,-75.88,8.341,auc,Paramilitary & successor
+44011,La Guajira · M011,La Guajira,-73.383,10.962,auc,Paramilitary & successor
+70035,Sucre · M035,Sucre,-75.66,9.645,auc,Paramilitary & successor
+25044,Cundinamarca · M044,Cundinamarca,-74.163,5.022,state,State forces
+08024,Atlántico · M024,Atlántico,-74.668,10.427,auc,Paramilitary & successor
+70036,Sucre · M036,Sucre,-75.57,9.343,state,State forces
+86029,Putumayo · M029,Putumayo,-75.764,1.148,farc,Guerrilla
+63018,Quindío · M018,Quindío,-75.745,4.307,farc,Guerrilla
+70037,Sucre · M037,Sucre,-75.215,9.601,auc,Paramilitary & successor
+17038,Caldas · M038,Caldas,-75.081,4.781,auc,Paramilitary & successor
+86030,Putumayo · M030,Putumayo,-75.451,0.27,farc,Guerrilla
+18071,Caquetá · M071,Caquetá,-74.732,0.149,farc,Guerrilla
+41065,Huila · M065,Huila,-74.977,2.805,farc,Guerrilla
+70038,Sucre · M038,Sucre,-75.415,9.751,auc,Paramilitary & successor
+17039,Caldas · M039,Caldas,-74.756,6.065,auc,Paramilitary & successor
+97011,Vaupés · M011,Vaupés,-71.137,1.065,farc,Guerrilla
+76025,Valle del Cauca · M025,Valle del Cauca,-76.463,3.831,farc,Guerrilla
+20031,Cesar · M031,Cesar,-72.975,9.528,auc,Paramilitary & successor
+73049,Tolima · M049,Tolima,-75.138,3.649,farc,Guerrilla
+68041,Santander · M041,Santander,-73.904,6.86,eln,Guerrilla
+18072,Caquetá · M072,Caquetá,-73.483,-0.636,farc,Guerrilla
+23061,Córdoba · M061,Córdoba,-75.721,7.978,auc,Paramilitary & successor
+52035,Nariño · M035,Nariño,-77.035,0.94,farc,Guerrilla
+41066,Huila · M066,Huila,-74.822,2.373,state,State forces
+97012,Vaupés · M012,Vaupés,-70.551,-0.3,none,None recorded
+20032,Cesar · M032,Cesar,-73.92,9.129,auc,Paramilitary & successor
+76026,Valle del Cauca · M026,Valle del Cauca,-76.608,4.148,farc,Guerrilla
+13046,Bolívar · M046,Bolívar,-74.039,8.608,auc,Paramilitary & successor
+05069,Antioquia · M069,Antioquia,-74.731,6.352,auc,Paramilitary & successor
+23062,Córdoba · M062,Córdoba,-75.481,8.466,auc,Paramilitary & successor
+05070,Antioquia · M070,Antioquia,-75.567,6.735,auc,Paramilitary & successor
+66022,Risaralda · M022,Risaralda,-76.12,5.324,eln,Guerrilla
+13047,Bolívar · M047,Bolívar,-74.904,8.569,auc,Paramilitary & successor
+73050,Tolima · M050,Tolima,-74.68,3.591,state,State forces
+91010,Amazonas · M010,Amazonas,-70.589,-1.518,none,None recorded
+95011,Guaviare · M011,Guaviare,-71.316,1.976,dis,Guerrilla
+25045,Cundinamarca · M045,Cundinamarca,-73.287,4.773,state,State forces
+41067,Huila · M067,Huila,-75.309,3.155,state,State forces
+17040,Caldas · M040,Caldas,-75.621,5.952,state,State forces
+13048,Bolívar · M048,Bolívar,-74.029,7.901,eln,Guerrilla
+76027,Valle del Cauca · M027,Valle del Cauca,-77.468,3.444,farc,Guerrilla
+25046,Cundinamarca · M046,Cundinamarca,-74.338,3.899,farc,Guerrilla
+27024,Chocó · M024,Chocó,-76.767,6.346,eln,Guerrilla
+15013,Boyacá · M013,Boyacá,-73.834,5.742,auc,Paramilitary & successor
+05071,Antioquia · M071,Antioquia,-76.645,7.42,cdg,Paramilitary & successor
+41068,Huila · M068,Huila,-75.737,2.567,state,State forces
+73051,Tolima · M051,Tolima,-75.17,4.167,farc,Guerrilla
+23063,Córdoba · M063,Córdoba,-76.258,9.0,auc,Paramilitary & successor
+18073,Caquetá · M073,Caquetá,-73.912,0.076,farc,Guerrilla
+18074,Caquetá · M074,Caquetá,-74.056,-0.261,farc,Guerrilla
+41069,Huila · M069,Huila,-75.192,2.912,farc,Guerrilla
+13049,Bolívar · M049,Bolívar,-74.507,8.66,auc,Paramilitary & successor
+52036,Nariño · M036,Nariño,-77.943,1.811,dis,Guerrilla
+20033,Cesar · M033,Cesar,-73.197,10.188,auc,Paramilitary & successor
+25047,Cundinamarca · M047,Cundinamarca,-74.519,4.966,auc,Paramilitary & successor
+50024,Meta · M024,Meta,-72.121,2.966,auc,Paramilitary & successor
+19027,Cauca · M027,Cauca,-76.287,1.727,farc,Guerrilla
+23064,Córdoba · M064,Córdoba,-76.178,8.749,state,State forces
+19028,Cauca · M028,Cauca,-77.064,3.124,farc,Guerrilla
+86031,Putumayo · M031,Putumayo,-75.771,1.479,farc,Guerrilla
+05072,Antioquia · M072,Antioquia,-75.102,6.673,auc,Paramilitary & successor
+17041,Caldas · M041,Caldas,-74.888,5.619,auc,Paramilitary & successor
+41070,Huila · M070,Huila,-75.352,2.943,farc,Guerrilla
+70039,Sucre · M039,Sucre,-75.452,9.425,auc,Paramilitary & successor
+23065,Córdoba · M065,Córdoba,-76.227,9.383,auc,Paramilitary & successor
+13050,Bolívar · M050,Bolívar,-74.11,8.963,auc,Paramilitary & successor
+73052,Tolima · M052,Tolima,-75.572,3.446,farc,Guerrilla
+99010,Vichada · M010,Vichada,-70.143,5.094,none,None recorded
+76028,Valle del Cauca · M028,Valle del Cauca,-76.203,3.854,farc,Guerrilla
+47033,Magdalena · M033,Magdalena,-74.534,10.357,auc,Paramilitary & successor
+41071,Huila · M071,Huila,-74.82,2.922,state,State forces
+85005,Casanare · M005,Casanare,-71.897,5.549,state,State forces
+41072,Huila · M072,Huila,-74.186,2.378,farc,Guerrilla
+41073,Huila · M073,Huila,-75.184,1.954,farc,Guerrilla
+18075,Caquetá · M075,Caquetá,-74.613,1.547,farc,Guerrilla
+94007,Guainía · M007,Guainía,-69.984,2.5,none,None recorded
+41074,Huila · M074,Huila,-75.699,2.761,farc,Guerrilla
+05073,Antioquia · M073,Antioquia,-75.081,7.603,auc,Paramilitary & successor
+99011,Vichada · M011,Vichada,-69.643,5.364,none,None recorded
+13051,Bolívar · M051,Bolívar,-74.798,7.804,auc,Paramilitary & successor
+17042,Caldas · M042,Caldas,-75.29,5.296,state,State forces
+50025,Meta · M025,Meta,-74.198,2.679,auc,Paramilitary & successor
+25048,Cundinamarca · M048,Cundinamarca,-74.197,5.291,auc,Paramilitary & successor
+76029,Valle del Cauca · M029,Valle del Cauca,-76.164,3.602,farc,Guerrilla
+25049,Cundinamarca · M049,Cundinamarca,-74.093,5.402,auc,Paramilitary & successor
+47034,Magdalena · M034,Magdalena,-74.219,9.832,auc,Paramilitary & successor
+41075,Huila · M075,Huila,-76.079,2.493,farc,Guerrilla
+50026,Meta · M026,Meta,-73.603,3.876,auc,Paramilitary & successor
+50027,Meta · M027,Meta,-72.74,3.226,auc,Paramilitary & successor
+17043,Caldas · M043,Caldas,-75.358,5.992,state,State forces
+41076,Huila · M076,Huila,-74.744,2.77,farc,Guerrilla
+17044,Caldas · M044,Caldas,-75.578,6.076,state,State forces
+73053,Tolima · M053,Tolima,-75.087,4.438,farc,Guerrilla
+20034,Cesar · M034,Cesar,-73.937,9.505,auc,Paramilitary & successor
+23066,Córdoba · M066,Córdoba,-75.758,8.293,auc,Paramilitary & successor
+18076,Caquetá · M076,Caquetá,-73.29,0.777,farc,Guerrilla
+41077,Huila · M077,Huila,-75.389,2.759,state,State forces
+25050,Cundinamarca · M050,Cundinamarca,-74.459,4.546,farc,Guerrilla
+41078,Huila · M078,Huila,-75.9,2.482,farc,Guerrilla
+54011,Norte de Santander · M011,Norte de Santander,-72.624,8.68,eln,Guerrilla
+15014,Boyacá · M014,Boyacá,-73.432,5.142,state,State forces
+73054,Tolima · M054,Tolima,-75.699,3.623,farc,Guerrilla
+23067,Córdoba · M067,Córdoba,-75.905,8.921,auc,Paramilitary & successor
+17045,Caldas · M045,Caldas,-74.96,5.117,auc,Paramilitary & successor
+63019,Quindío · M019,Quindío,-76.111,4.505,farc,Guerrilla
+08025,Atlántico · M025,Atlántico,-75.079,10.465,auc,Paramilitary & successor
+08026,Atlántico · M026,Atlántico,-74.473,10.665,auc,Paramilitary & successor
+13052,Bolívar · M052,Bolívar,-74.388,8.453,auc,Paramilitary & successor
+17046,Caldas · M046,Caldas,-75.745,5.802,state,State forces
+54012,Norte de Santander · M012,Norte de Santander,-73.497,8.218,auc,Paramilitary & successor
+41079,Huila · M079,Huila,-75.268,2.452,farc,Guerrilla
+05074,Antioquia · M074,Antioquia,-74.937,6.997,auc,Paramilitary & successor
+41080,Huila · M080,Huila,-75.005,2.516,farc,Guerrilla
+17047,Caldas · M047,Caldas,-75.43,5.569,auc,Paramilitary & successor
+68042,Santander · M042,Santander,-73.348,7.29,eln,Guerrilla
+23068,Córdoba · M068,Córdoba,-75.817,8.619,auc,Paramilitary & successor
+20035,Cesar · M035,Cesar,-73.234,10.401,auc,Paramilitary & successor
+70040,Sucre · M040,Sucre,-75.814,9.497,auc,Paramilitary & successor
+91011,Amazonas · M011,Amazonas,-72.998,-1.485,none,None recorded
+13053,Bolívar · M053,Bolívar,-74.025,8.766,auc,Paramilitary & successor
+70041,Sucre · M041,Sucre,-75.261,8.699,auc,Paramilitary & successor
+13054,Bolívar · M054,Bolívar,-75.059,8.239,auc,Paramilitary & successor
+47035,Magdalena · M035,Magdalena,-74.344,10.62,auc,Paramilitary & successor
+25051,Cundinamarca · M051,Cundinamarca,-74.23,3.683,farc,Guerrilla
+20036,Cesar · M036,Cesar,-73.031,9.89,auc,Paramilitary & successor
+91012,Amazonas · M012,Amazonas,-70.685,-1.715,none,None recorded
+05075,Antioquia · M075,Antioquia,-76.377,7.021,auc,Paramilitary & successor
+47036,Magdalena · M036,Magdalena,-74.375,10.343,auc,Paramilitary & successor
+50028,Meta · M028,Meta,-73.957,3.132,auc,Paramilitary & successor
+23069,Córdoba · M069,Córdoba,-76.307,7.791,auc,Paramilitary & successor
+13055,Bolívar · M055,Bolívar,-74.879,7.914,auc,Paramilitary & successor
+50029,Meta · M029,Meta,-73.389,2.603,auc,Paramilitary & successor
+95012,Guaviare · M012,Guaviare,-72.863,2.007,farc,Guerrilla
+05076,Antioquia · M076,Antioquia,-75.327,7.399,auc,Paramilitary & successor
+13056,Bolívar · M056,Bolívar,-74.55,7.779,eln,Guerrilla
+19029,Cauca · M029,Cauca,-76.897,1.967,farc,Guerrilla
+47037,Magdalena · M037,Magdalena,-73.709,10.655,auc,Paramilitary & successor
+23070,Córdoba · M070,Córdoba,-77.126,8.404,cdg,Paramilitary & successor
+23071,Córdoba · M071,Córdoba,-75.239,7.867,auc,Paramilitary & successor
+19030,Cauca · M030,Cauca,-76.501,2.316,farc,Guerrilla
+05077,Antioquia · M077,Antioquia,-75.291,6.263,auc,Paramilitary & successor
+50030,Meta · M030,Meta,-72.635,3.279,auc,Paramilitary & successor
+05078,Antioquia · M078,Antioquia,-74.848,7.209,auc,Paramilitary & successor
+41081,Huila · M081,Huila,-75.196,2.104,farc,Guerrilla
+25052,Cundinamarca · M052,Cundinamarca,-74.187,3.922,state,State forces
+13057,Bolívar · M057,Bolívar,-74.725,8.738,auc,Paramilitary & successor
+73055,Tolima · M055,Tolima,-74.837,3.785,farc,Guerrilla
+54013,Norte de Santander · M013,Norte de Santander,-73.374,8.62,eln,Guerrilla
+18077,Caquetá · M077,Caquetá,-74.618,1.926,farc,Guerrilla
+25053,Cundinamarca · M053,Cundinamarca,-73.651,4.193,state,State forces
+17048,Caldas · M048,Caldas,-74.528,5.644,auc,Paramilitary & successor
+19031,Cauca · M031,Cauca,-77.732,3.077,farc,Guerrilla
+23072,Córdoba · M072,Córdoba,-76.638,8.495,auc,Paramilitary & successor
+05079,Antioquia · M079,Antioquia,-75.273,6.776,auc,Paramilitary & successor
+23073,Córdoba · M073,Córdoba,-76.133,7.678,auc,Paramilitary & successor
+08027,Atlántico · M027,Atlántico,-75.251,10.341,auc,Paramilitary & successor
+66023,Risaralda · M023,Risaralda,-75.56,5.005,farc,Guerrilla
+97013,Vaupés · M013,Vaupés,-70.851,0.421,none,None recorded
+20037,Cesar · M037,Cesar,-73.382,9.814,auc,Paramilitary & successor
+25054,Cundinamarca · M054,Cundinamarca,-74.137,4.561,auc,Paramilitary & successor
+17049,Caldas · M049,Caldas,-75.173,5.621,auc,Paramilitary & successor
+08028,Atlántico · M028,Atlántico,-74.851,10.96,auc,Paramilitary & successor
+13058,Bolívar · M058,Bolívar,-74.247,7.708,eln,Guerrilla
+86032,Putumayo · M032,Putumayo,-76.939,0.568,dis,Guerrilla
+27025,Chocó · M025,Chocó,-76.941,6.282,eln,Guerrilla
+52037,Nariño · M037,Nariño,-77.209,1.005,farc,Guerrilla
+85006,Casanare · M006,Casanare,-71.028,4.046,farc,Guerrilla
+68043,Santander · M043,Santander,-72.861,6.691,eln,Guerrilla
+47038,Magdalena · M038,Magdalena,-73.871,10.635,auc,Paramilitary & successor
+27026,Chocó · M026,Chocó,-76.364,6.66,auc,Paramilitary & successor
+23074,Córdoba · M074,Córdoba,-76.327,8.903,state,State forces
+05080,Antioquia · M080,Antioquia,-76.489,7.359,farc,Guerrilla
+52038,Nariño · M038,Nariño,-77.487,1.44,farc,Guerrilla
+18078,Caquetá · M078,Caquetá,-74.728,1.534,farc,Guerrilla
+41082,Huila · M082,Huila,-74.526,2.984,state,State forces
+20038,Cesar · M038,Cesar,-73.456,9.449,auc,Paramilitary & successor
+41083,Huila · M083,Huila,-74.344,2.252,auc,Paramilitary & successor
+23075,Córdoba · M075,Córdoba,-76.275,8.656,state,State forces
+08029,Atlántico · M029,Atlántico,-74.77,10.226,auc,Paramilitary & successor
+73056,Tolima · M056,Tolima,-75.098,3.773,farc,Guerrilla
+47039,Magdalena · M039,Magdalena,-73.67,10.367,auc,Paramilitary & successor
+08030,Atlántico · M030,Atlántico,-75.626,10.311,auc,Paramilitary & successor
+99012,Vichada · M012,Vichada,-69.348,4.695,none,None recorded
+18079,Caquetá · M079,Caquetá,-74.239,1.614,farc,Guerrilla
+05081,Antioquia · M081,Antioquia,-75.3,7.593,auc,Paramilitary & successor
+50031,Meta · M031,Meta,-72.904,2.649,auc,Paramilitary & successor
+27027,Chocó · M027,Chocó,-76.778,5.079,eln,Guerrilla
+23076,Córdoba · M076,Córdoba,-76.305,7.65,cdg,Paramilitary & successor
+13059,Bolívar · M059,Bolívar,-74.711,8.076,auc,Paramilitary & successor
+17050,Caldas · M050,Caldas,-75.737,6.042,state,State forces
+27028,Chocó · M028,Chocó,-76.696,5.248,eln,Guerrilla
+66024,Risaralda · M024,Risaralda,-76.415,5.353,eln,Guerrilla
+13060,Bolívar · M060,Bolívar,-74.156,9.162,auc,Paramilitary & successor
+50032,Meta · M032,Meta,-73.741,2.895,auc,Paramilitary & successor
+15015,Boyacá · M015,Boyacá,-72.501,6.045,state,State forces
+97014,Vaupés · M014,Vaupés,-69.555,1.564,none,None recorded
+18080,Caquetá · M080,Caquetá,-73.488,0.033,farc,Guerrilla
+05082,Antioquia · M082,Antioquia,-74.611,6.498,auc,Paramilitary & successor
+73057,Tolima · M057,Tolima,-74.451,3.196,farc,Guerrilla
+25055,Cundinamarca · M055,Cundinamarca,-74.393,5.707,auc,Paramilitary & successor
+73058,Tolima · M058,Tolima,-74.928,3.544,farc,Guerrilla
+68044,Santander · M044,Santander,-74.371,6.241,auc,Paramilitary & successor
+25056,Cundinamarca · M056,Cundinamarca,-74.443,5.256,auc,Paramilitary & successor
+17051,Caldas · M051,Caldas,-75.559,5.68,state,State forces
+68045,Santander · M045,Santander,-73.686,6.229,eln,Guerrilla
+17052,Caldas · M052,Caldas,-74.974,4.747,farc,Guerrilla
+23077,Córdoba · M077,Córdoba,-76.35,9.099,auc,Paramilitary & successor
+66025,Risaralda · M025,Risaralda,-75.762,5.214,state,State forces
+68046,Santander · M046,Santander,-73.859,7.671,eln,Guerrilla
+41084,Huila · M084,Huila,-76.147,2.875,farc,Guerrilla
+20039,Cesar · M039,Cesar,-74.0,9.412,auc,Paramilitary & successor
+41085,Huila · M085,Huila,-74.693,2.494,farc,Guerrilla
+54014,Norte de Santander · M014,Norte de Santander,-72.752,8.312,eln,Guerrilla
+66026,Risaralda · M026,Risaralda,-75.735,5.415,state,State forces
+50033,Meta · M033,Meta,-72.76,3.421,state,State forces
+23078,Córdoba · M078,Córdoba,-75.821,8.792,auc,Paramilitary & successor
+41086,Huila · M086,Huila,-74.856,2.774,farc,Guerrilla
+76030,Valle del Cauca · M030,Valle del Cauca,-75.853,3.859,farc,Guerrilla
+25057,Cundinamarca · M057,Cundinamarca,-74.096,4.876,state,State forces
+05083,Antioquia · M083,Antioquia,-75.042,6.482,auc,Paramilitary & successor
+23079,Córdoba · M079,Córdoba,-75.05,7.918,auc,Paramilitary & successor
+76031,Valle del Cauca · M031,Valle del Cauca,-76.458,3.168,farc,Guerrilla
+52039,Nariño · M039,Nariño,-77.111,0.837,farc,Guerrilla
+41087,Huila · M087,Huila,-75.635,2.355,state,State forces
+76032,Valle del Cauca · M032,Valle del Cauca,-76.964,3.452,farc,Guerrilla
+73059,Tolima · M059,Tolima,-74.885,4.526,auc,Paramilitary & successor
+76033,Valle del Cauca · M033,Valle del Cauca,-76.651,3.939,farc,Guerrilla
+41088,Huila · M088,Huila,-75.531,1.672,farc,Guerrilla
+73060,Tolima · M060,Tolima,-74.677,3.452,state,State forces
+68047,Santander · M047,Santander,-73.616,7.611,eln,Guerrilla
+19032,Cauca · M032,Cauca,-76.72,1.597,farc,Guerrilla
+17053,Caldas · M053,Caldas,-74.553,6.07,auc,Paramilitary & successor
+95013,Guaviare · M013,Guaviare,-71.728,1.299,farc,Guerrilla
+25058,Cundinamarca · M058,Cundinamarca,-74.658,4.683,state,State forces
+23080,Córdoba · M080,Córdoba,-75.954,7.864,auc,Paramilitary & successor
+05084,Antioquia · M084,Antioquia,-74.687,6.621,auc,Paramilitary & successor
+68048,Santander · M048,Santander,-74.241,6.455,eln,Guerrilla
+99013,Vichada · M013,Vichada,-70.215,3.43,none,None recorded
+05085,Antioquia · M085,Antioquia,-75.154,6.87,auc,Paramilitary & successor
+23081,Córdoba · M081,Córdoba,-76.084,7.793,state,State forces
+41089,Huila · M089,Huila,-75.355,2.069,farc,Guerrilla
+47040,Magdalena · M040,Magdalena,-73.938,9.964,auc,Paramilitary & successor
+18081,Caquetá · M081,Caquetá,-74.212,2.089,farc,Guerrilla
+41090,Huila · M090,Huila,-75.921,2.945,state,State forces
+76034,Valle del Cauca · M034,Valle del Cauca,-75.77,3.401,farc,Guerrilla
+25059,Cundinamarca · M059,Cundinamarca,-74.0,4.501,auc,Paramilitary & successor
+27029,Chocó · M029,Chocó,-76.204,5.983,state,State forces
+47041,Magdalena · M041,Magdalena,-74.008,10.217,auc,Paramilitary & successor
